@@ -1,0 +1,98 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:hdd_chassis_35"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 120.0,
+      "id": "createlitho:unsealed_hda_35"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hda_35"
+        },
+        {
+          "item": "createlitho:spindle_motor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hda_35"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hda_35"
+        },
+        {
+          "item": "createlitho:thin_film_platter"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hda_35"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hda_35"
+        },
+        {
+          "item": "createlitho:thin_film_platter"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hda_35"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hda_35"
+        },
+        {
+          "item": "createlitho:thin_film_head_stack"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hda_35"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hda_35"
+        },
+        {
+          "item": "createlitho:voice_coil_actuator"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hda_35"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_hda_35"
+  }
+}

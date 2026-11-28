@@ -1,0 +1,87 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:electron_tube"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 90.0,
+      "id": "createlitho:ccfl_lamp"
+    },
+    {
+      "chance": 10.0,
+      "id": "createlitho:electronic_scrap"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_ccfl_lamp"
+        },
+        {
+          "tag": "c:dusts/glowstone"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_ccfl_lamp"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_ccfl_lamp"
+        },
+        {
+          "item": "createlitho:copper_wire"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_ccfl_lamp"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_ccfl_lamp"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_ccfl_lamp"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_ccfl_lamp"
+        },
+        {
+          "item": "createlitho:soldering_iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_ccfl_lamp"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_ccfl_lamp"
+  }
+}

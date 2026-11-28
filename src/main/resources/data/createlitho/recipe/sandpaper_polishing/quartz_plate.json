@@ -1,0 +1,13 @@
+{
+  "type": "create:sandpaper_polishing",
+  "ingredients": [
+    {
+      "item": "createlitho:quartz_plate"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:polished_quartz_plate"
+    }
+  ]
+}

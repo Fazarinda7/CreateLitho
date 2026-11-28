@@ -1,0 +1,183 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:colour_lcd_cell"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 75.0,
+      "id": "createlitho:colour_lcd_panel"
+    },
+    {
+      "chance": 25.0,
+      "id": "createlitho:electronic_scrap"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_panel"
+        },
+        {
+          "item": "createlitho:lcd_driver_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_panel"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_panel"
+        },
+        {
+          "item": "createlitho:lcd_driver_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_panel"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_panel"
+        },
+        {
+          "item": "createlitho:lcd_driver_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_panel"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_panel"
+        },
+        {
+          "item": "createlitho:logic_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_panel"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_panel"
+        },
+        {
+          "item": "createlitho:backlight_panel"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_panel"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_panel"
+        },
+        {
+          "item": "createlitho:capacitor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_panel"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_panel"
+        },
+        {
+          "item": "createlitho:capacitor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_panel"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_panel"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_panel"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_panel"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_panel"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_panel"
+        },
+        {
+          "item": "createlitho:soldering_iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_panel"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_colour_lcd_panel"
+  }
+}

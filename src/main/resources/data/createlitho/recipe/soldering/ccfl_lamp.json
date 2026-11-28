@@ -1,0 +1,20 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "create:electron_tube"
+  },
+  "components": [
+    {
+      "tag": "c:dusts/glowstone"
+    },
+    {
+      "item": "createlitho:copper_wire"
+    }
+  ],
+  "solder": 1,
+  "joints": 2,
+  "hand": true,
+  "result": {
+    "id": "createlitho:ccfl_lamp"
+  }
+}

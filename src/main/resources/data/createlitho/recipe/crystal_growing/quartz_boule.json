@@ -1,0 +1,17 @@
+{
+  "type": "createlitho:crystal_growing",
+  "ingredients": [
+    {
+      "tag": "c:gems/quartz",
+      "count": 8
+    }
+  ],
+  "seed": {
+    "item": "createlitho:quartz_seed_crystal"
+  },
+  "heat_requirement": "heated",
+  "processing_time": 800,
+  "result": {
+    "id": "createlitho:quartz_boule"
+  }
+}

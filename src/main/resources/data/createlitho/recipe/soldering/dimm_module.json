@@ -1,0 +1,32 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:dimm_pcb"
+  },
+  "components": [
+    {
+      "item": "createlitho:stacked_dram_chip"
+    },
+    {
+      "item": "createlitho:stacked_dram_chip"
+    },
+    {
+      "item": "createlitho:stacked_dram_chip"
+    },
+    {
+      "item": "createlitho:stacked_dram_chip"
+    },
+    {
+      "item": "createlitho:capacitor"
+    },
+    {
+      "item": "minecraft:gold_nugget"
+    }
+  ],
+  "solder": 3,
+  "joints": 14,
+  "hand": false,
+  "result": {
+    "id": "createlitho:dimm_module"
+  }
+}

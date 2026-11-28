@@ -1,0 +1,36 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "create:brass_sheet"
+    },
+    "M": {
+      "item": "createlitho:multilayer_mirror"
+    },
+    "X": {
+      "item": "createlitho:excimer_laser"
+    },
+    "D": {
+      "item": "createlitho:dip_processor"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "L": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "pattern": [
+    " B B ",
+    "MXDXM",
+    "BPLPB",
+    " B B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:euv_light_source"
+  },
+  "show_notification": false
+}

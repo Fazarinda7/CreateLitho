@@ -1,0 +1,17 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "createlitho:scrap_substrate"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:silicon_dust"
+    },
+    {
+      "id": "createlitho:silicon_dust",
+      "chance": 0.5
+    }
+  ]
+}

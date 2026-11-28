@@ -1,0 +1,63 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:hepa_filter"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "chance": 120.0,
+      "id": "createlitho:ulpa_filter"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_ulpa_filter"
+        },
+        {
+          "item": "createlitho:filter_media"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_ulpa_filter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_ulpa_filter"
+        },
+        {
+          "item": "createlitho:glass_fiber"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_ulpa_filter"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_ulpa_filter"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_ulpa_filter"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_ulpa_filter"
+  }
+}

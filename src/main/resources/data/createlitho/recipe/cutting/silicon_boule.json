@@ -1,0 +1,19 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:silicon_boule"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:sliced_silicon_wafer",
+      "count": 6
+    },
+    {
+      "id": "createlitho:silicon_dust",
+      "chance": 0.5
+    }
+  ],
+  "processing_time": 400
+}

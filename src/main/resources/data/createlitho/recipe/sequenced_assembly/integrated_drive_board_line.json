@@ -1,0 +1,151 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:module_pcb"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 80.0,
+      "id": "createlitho:integrated_drive_board"
+    },
+    {
+      "chance": 20.0,
+      "id": "createlitho:electronic_scrap"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_integrated_drive_board"
+        },
+        {
+          "item": "createlitho:dip_processor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_integrated_drive_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_integrated_drive_board"
+        },
+        {
+          "item": "createlitho:tsop_dram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_integrated_drive_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_integrated_drive_board"
+        },
+        {
+          "item": "createlitho:logic_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_integrated_drive_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_integrated_drive_board"
+        },
+        {
+          "item": "createlitho:crystal_oscillator"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_integrated_drive_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_integrated_drive_board"
+        },
+        {
+          "item": "createlitho:capacitor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_integrated_drive_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_integrated_drive_board"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_integrated_drive_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_integrated_drive_board"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_integrated_drive_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_integrated_drive_board"
+        },
+        {
+          "item": "createlitho:soldering_iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_integrated_drive_board"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_integrated_drive_board"
+  }
+}

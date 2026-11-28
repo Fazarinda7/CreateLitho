@@ -1,0 +1,8 @@
+{
+  "values": [
+    "createlitho:sliced_silicon_wafer",
+    "createlitho:polished_silicon_wafer",
+    "createlitho:oxidized_silicon_wafer",
+    "createlitho:coated_silicon_wafer"
+  ]
+}

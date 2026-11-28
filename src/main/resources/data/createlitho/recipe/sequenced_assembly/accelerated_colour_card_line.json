@@ -1,0 +1,199 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:bare_blue_pcb"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 80.0,
+      "id": "createlitho:accelerated_colour_card"
+    },
+    {
+      "chance": 20.0,
+      "id": "createlitho:electronic_scrap"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_accelerated_colour_card"
+        },
+        {
+          "item": "createlitho:stacked_vram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_accelerated_colour_card"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_accelerated_colour_card"
+        },
+        {
+          "item": "createlitho:stacked_vram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_accelerated_colour_card"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_accelerated_colour_card"
+        },
+        {
+          "item": "createlitho:graphics_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_accelerated_colour_card"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_accelerated_colour_card"
+        },
+        {
+          "item": "createlitho:heatsink"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_accelerated_colour_card"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_accelerated_colour_card"
+        },
+        {
+          "item": "createlitho:crystal_oscillator"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_accelerated_colour_card"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_accelerated_colour_card"
+        },
+        {
+          "item": "createlitho:capacitor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_accelerated_colour_card"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_accelerated_colour_card"
+        },
+        {
+          "item": "createlitho:capacitor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_accelerated_colour_card"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_accelerated_colour_card"
+        },
+        {
+          "item": "createlitho:card_bracket"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_accelerated_colour_card"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_accelerated_colour_card"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_accelerated_colour_card"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_accelerated_colour_card"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_accelerated_colour_card"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_accelerated_colour_card"
+        },
+        {
+          "item": "createlitho:soldering_iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_accelerated_colour_card"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_accelerated_colour_card"
+  }
+}

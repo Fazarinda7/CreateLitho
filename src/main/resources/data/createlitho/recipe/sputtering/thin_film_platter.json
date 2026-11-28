@@ -1,0 +1,13 @@
+{
+  "type": "createlitho:sputtering",
+  "ingredient": {
+    "item": "createlitho:polished_glass_platter"
+  },
+  "target": {
+    "item": "createlitho:magnetic_alloy_target"
+  },
+  "processing_time": 400,
+  "result": {
+    "id": "createlitho:thin_film_platter"
+  }
+}

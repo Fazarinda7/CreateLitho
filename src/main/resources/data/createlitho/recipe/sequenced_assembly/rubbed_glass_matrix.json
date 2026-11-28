@@ -1,0 +1,93 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:exposed_glass_matrix"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 88.0,
+      "id": "createlitho:rubbed_glass_matrix"
+    },
+    {
+      "chance": 12,
+      "id": "createlitho:scrap_substrate"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_glass_matrix"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 100,
+          "fluid": "minecraft:water"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_glass_matrix"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_glass_matrix"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 50,
+          "fluid": "createlitho:sulfuric_acid"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_glass_matrix"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_glass_matrix"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 25,
+          "fluid": "createlitho:photoresist"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_glass_matrix"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_glass_matrix"
+        },
+        {
+          "item": "create:sand_paper"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_glass_matrix"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_glass_matrix"
+  }
+}

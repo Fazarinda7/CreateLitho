@@ -1,0 +1,86 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:chrome_mask_blank"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 120.0,
+      "id": "createlitho:head_reticle"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_head_reticle"
+        },
+        {
+          "item": "minecraft:compass"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_head_reticle"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_head_reticle"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 50,
+          "fluid": "createlitho:photoresist"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_head_reticle"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_head_reticle"
+        },
+        {
+          "item": "createlitho:optical_lens"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_head_reticle"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_head_reticle"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 50,
+          "fluid": "createlitho:sulfuric_acid"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_head_reticle"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_head_reticle"
+  }
+}

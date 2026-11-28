@@ -1,0 +1,13 @@
+{
+  "type": "createlitho:sputtering",
+  "ingredient": {
+    "item": "createlitho:oxidized_silicon_wafer"
+  },
+  "target": {
+    "item": "createlitho:magnetic_alloy_target"
+  },
+  "processing_time": 400,
+  "result": {
+    "id": "createlitho:magnetic_film_wafer"
+  }
+}

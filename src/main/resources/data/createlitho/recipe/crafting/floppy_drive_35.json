@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "create:brass_sheet"
+    },
+    "C": {
+      "item": "createlitho:drive_controller_board"
+    },
+    "M": {
+      "item": "createlitho:spindle_motor"
+    },
+    "H": {
+      "item": "createlitho:ferrite_head"
+    },
+    "T": {
+      "item": "createlitho:stepper_motor"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "MHT",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:floppy_drive_35"
+  }
+}

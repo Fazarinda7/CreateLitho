@@ -1,0 +1,90 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:exposed_wafer_video"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 88.0,
+      "id": "createlitho:patterned_wafer_video"
+    },
+    {
+      "chance": 12,
+      "id": "createlitho:scrap_substrate"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_wafer_video"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 100,
+          "fluid": "minecraft:water"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_wafer_video"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_wafer_video"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 50,
+          "fluid": "createlitho:sulfuric_acid"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_wafer_video"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_wafer_video"
+        },
+        {
+          "item": "minecraft:redstone"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_wafer_video"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_wafer_video"
+        },
+        {
+          "item": "create:copper_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_wafer_video"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_wafer_video"
+  }
+}

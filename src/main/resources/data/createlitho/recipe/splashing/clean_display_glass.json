@@ -1,0 +1,13 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "createlitho:display_glass"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:clean_display_glass"
+    }
+  ]
+}

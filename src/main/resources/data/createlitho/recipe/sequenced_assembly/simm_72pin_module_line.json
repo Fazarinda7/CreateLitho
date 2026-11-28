@@ -1,0 +1,167 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:module_pcb"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 80.0,
+      "id": "createlitho:simm_72pin_module"
+    },
+    {
+      "chance": 20.0,
+      "id": "createlitho:electronic_scrap"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_simm_72pin_module"
+        },
+        {
+          "item": "createlitho:tsop_dram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_simm_72pin_module"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_simm_72pin_module"
+        },
+        {
+          "item": "createlitho:tsop_dram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_simm_72pin_module"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_simm_72pin_module"
+        },
+        {
+          "item": "createlitho:tsop_dram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_simm_72pin_module"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_simm_72pin_module"
+        },
+        {
+          "item": "createlitho:tsop_dram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_simm_72pin_module"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_simm_72pin_module"
+        },
+        {
+          "item": "createlitho:capacitor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_simm_72pin_module"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_simm_72pin_module"
+        },
+        {
+          "item": "minecraft:gold_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_simm_72pin_module"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_simm_72pin_module"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_simm_72pin_module"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_simm_72pin_module"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_simm_72pin_module"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_simm_72pin_module"
+        },
+        {
+          "item": "createlitho:soldering_iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_simm_72pin_module"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_simm_72pin_module"
+  }
+}

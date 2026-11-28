@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "createlitho:molding_compound"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:floppy_shell"
+    }
+  ]
+}

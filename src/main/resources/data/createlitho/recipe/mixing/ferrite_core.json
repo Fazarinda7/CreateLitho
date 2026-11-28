@@ -1,0 +1,21 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "c:nuggets/iron"
+    },
+    {
+      "tag": "c:nuggets/iron"
+    },
+    {
+      "item": "create:zinc_nugget"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:ferrite_core",
+      "count": 2
+    }
+  ],
+  "heat_requirement": "heated"
+}

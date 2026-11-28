@@ -1,0 +1,28 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:patterned_wafer_video"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:video_controller_die",
+      "count": 2
+    },
+    {
+      "id": "createlitho:vram_die",
+      "count": 3
+    },
+    {
+      "id": "createlitho:vram_die",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "createlitho:defective_die",
+      "count": 2
+    }
+  ],
+  "processing_time": 300
+}

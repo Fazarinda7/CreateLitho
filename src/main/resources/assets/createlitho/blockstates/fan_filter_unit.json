@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "createlitho:block/fan_filter_unit"
+    }
+  }
+}

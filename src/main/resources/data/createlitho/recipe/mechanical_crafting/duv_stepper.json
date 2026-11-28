@@ -1,0 +1,39 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "key": {
+    "L": {
+      "item": "createlitho:optical_lens"
+    },
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "E": {
+      "item": "createlitho:excimer_laser"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "G": {
+      "item": "createlitho:green_circuit_board"
+    },
+    "A": {
+      "item": "createlitho:contact_aligner"
+    },
+    "C": {
+      "item": "create:large_cogwheel"
+    }
+  },
+  "pattern": [
+    " LLL ",
+    "BBEBB",
+    "PGAGP",
+    "BBCBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:duv_stepper"
+  },
+  "show_notification": false
+}

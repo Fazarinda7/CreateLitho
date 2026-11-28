@@ -1,0 +1,38 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "create:industrial_iron_block"
+    },
+    "M": {
+      "item": "createlitho:multilayer_mirror"
+    },
+    "Q": {
+      "item": "createlitho:tsop_dram_chip"
+    },
+    "G": {
+      "item": "createlitho:green_circuit_board"
+    },
+    "D": {
+      "item": "createlitho:duv_stepper"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "X": {
+      "item": "createlitho:euv_light_source"
+    }
+  },
+  "pattern": [
+    "IMMMI",
+    "QGDGQ",
+    "IPXPI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:euv_scanner"
+  },
+  "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:lead_frame"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:thin_lead_frame",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "createlitho:item/lab_coat",
+    "layer1": "createlitho:item/lab_coat_overlay"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:polished_quartz_plate"
+  },
+  "loops": 5,
+  "results": [
+    {
+      "chance": 120.0,
+      "id": "createlitho:multilayer_mirror"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_multilayer_mirror"
+        },
+        {
+          "item": "createlitho:silicon_dust"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_multilayer_mirror"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_multilayer_mirror"
+        },
+        {
+          "tag": "c:nuggets/iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_multilayer_mirror"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_multilayer_mirror"
+  }
+}

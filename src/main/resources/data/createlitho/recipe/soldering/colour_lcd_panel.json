@@ -1,0 +1,35 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:colour_lcd_cell"
+  },
+  "components": [
+    {
+      "item": "createlitho:lcd_driver_chip"
+    },
+    {
+      "item": "createlitho:lcd_driver_chip"
+    },
+    {
+      "item": "createlitho:lcd_driver_chip"
+    },
+    {
+      "item": "createlitho:logic_chip"
+    },
+    {
+      "item": "createlitho:backlight_panel"
+    },
+    {
+      "item": "createlitho:capacitor"
+    },
+    {
+      "item": "createlitho:capacitor"
+    }
+  ],
+  "solder": 3,
+  "joints": 20,
+  "hand": false,
+  "result": {
+    "id": "createlitho:colour_lcd_panel"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:dimm_pcb"
+  },
+  "components": [
+    {
+      "item": "createlitho:bga_dram_chip"
+    },
+    {
+      "item": "createlitho:bga_dram_chip"
+    },
+    {
+      "item": "createlitho:bga_dram_chip"
+    },
+    {
+      "item": "createlitho:bga_dram_chip"
+    },
+    {
+      "item": "createlitho:capacitor"
+    },
+    {
+      "item": "createlitho:resistor"
+    },
+    {
+      "item": "minecraft:gold_nugget"
+    }
+  ],
+  "solder": 3,
+  "joints": 16,
+  "hand": false,
+  "result": {
+    "id": "createlitho:ddr_module"
+  }
+}

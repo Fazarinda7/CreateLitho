@@ -1,0 +1,67 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:floppy_jacket"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 95.0,
+      "id": "createlitho:floppy_disk_525"
+    },
+    {
+      "chance": 5,
+      "id": "createlitho:floppy_jacket"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_floppy_disk_525"
+        },
+        {
+          "item": "createlitho:floppy_cookie"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_floppy_disk_525"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_floppy_disk_525"
+        },
+        {
+          "item": "minecraft:paper"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_floppy_disk_525"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_floppy_disk_525"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_floppy_disk_525"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_floppy_disk_525"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "createlitho:photolithography",
+  "ingredient": {
+    "item": "createlitho:coated_silicon_wafer"
+  },
+  "mask": {
+    "item": "createlitho:video_photomask"
+  },
+  "resolution": "micron",
+  "processing_time": 450,
+  "result": {
+    "id": "createlitho:exposed_wafer_video"
+  }
+}

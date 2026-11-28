@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:quartz_boule"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:quartz_plate",
+      "count": 4
+    }
+  ],
+  "processing_time": 300
+}

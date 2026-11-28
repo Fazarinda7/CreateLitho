@@ -1,0 +1,103 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:exposed_wafer_gpu"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "chance": 70.0,
+      "id": "createlitho:patterned_wafer_gpu"
+    },
+    {
+      "chance": 30,
+      "id": "createlitho:scrap_substrate"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_wafer_gpu"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 100,
+          "fluid": "minecraft:water"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_wafer_gpu"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_wafer_gpu"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 50,
+          "fluid": "createlitho:sulfuric_acid"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_wafer_gpu"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_wafer_gpu"
+        },
+        {
+          "tag": "c:dusts/glowstone"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_wafer_gpu"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_wafer_gpu"
+        },
+        {
+          "item": "create:copper_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_wafer_gpu"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_wafer_gpu"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_wafer_gpu"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_wafer_gpu"
+  }
+}

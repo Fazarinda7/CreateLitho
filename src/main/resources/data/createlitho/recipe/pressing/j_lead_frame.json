@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "createlitho:lead_frame"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:j_lead_frame"
+    }
+  ]
+}

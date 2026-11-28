@@ -1,0 +1,70 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:chrome_mask_blank"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 120.0,
+      "id": "createlitho:matrix_lcd_photomask"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_matrix_lcd_photomask"
+        },
+        {
+          "item": "minecraft:map"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_matrix_lcd_photomask"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_matrix_lcd_photomask"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 50,
+          "fluid": "createlitho:photoresist"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_matrix_lcd_photomask"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_matrix_lcd_photomask"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 50,
+          "fluid": "createlitho:sulfuric_acid"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_matrix_lcd_photomask"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_matrix_lcd_photomask"
+  }
+}

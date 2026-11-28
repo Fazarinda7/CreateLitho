@@ -1,0 +1,199 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:bare_green_pcb"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 80.0,
+      "id": "createlitho:mono_graphics_adapter"
+    },
+    {
+      "chance": 20.0,
+      "id": "createlitho:electronic_scrap"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_mono_graphics_adapter"
+        },
+        {
+          "item": "createlitho:soj_vram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_mono_graphics_adapter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_mono_graphics_adapter"
+        },
+        {
+          "item": "createlitho:soj_vram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_mono_graphics_adapter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_mono_graphics_adapter"
+        },
+        {
+          "item": "createlitho:video_controller_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_mono_graphics_adapter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_mono_graphics_adapter"
+        },
+        {
+          "item": "createlitho:logic_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_mono_graphics_adapter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_mono_graphics_adapter"
+        },
+        {
+          "item": "createlitho:logic_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_mono_graphics_adapter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_mono_graphics_adapter"
+        },
+        {
+          "item": "createlitho:crystal_oscillator"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_mono_graphics_adapter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_mono_graphics_adapter"
+        },
+        {
+          "item": "createlitho:capacitor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_mono_graphics_adapter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_mono_graphics_adapter"
+        },
+        {
+          "item": "createlitho:card_bracket"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_mono_graphics_adapter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_mono_graphics_adapter"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_mono_graphics_adapter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_mono_graphics_adapter"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_mono_graphics_adapter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_mono_graphics_adapter"
+        },
+        {
+          "item": "createlitho:soldering_iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_mono_graphics_adapter"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_mono_graphics_adapter"
+  }
+}

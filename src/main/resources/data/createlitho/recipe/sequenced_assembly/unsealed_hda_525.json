@@ -1,0 +1,98 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:hdd_chassis_525"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 120.0,
+      "id": "createlitho:unsealed_hda_525"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hda_525"
+        },
+        {
+          "item": "createlitho:spindle_motor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hda_525"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hda_525"
+        },
+        {
+          "item": "createlitho:oxide_platter"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hda_525"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hda_525"
+        },
+        {
+          "item": "createlitho:oxide_platter"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hda_525"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hda_525"
+        },
+        {
+          "item": "createlitho:ferrite_head_stack"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hda_525"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hda_525"
+        },
+        {
+          "item": "createlitho:stepper_motor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hda_525"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_hda_525"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "create:sandpaper_polishing",
+  "ingredients": [
+    {
+      "item": "createlitho:sliced_silicon_wafer"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:polished_silicon_wafer"
+    }
+  ]
+}

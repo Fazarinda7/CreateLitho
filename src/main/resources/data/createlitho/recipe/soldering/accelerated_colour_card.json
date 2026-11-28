@@ -1,0 +1,38 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:bare_blue_pcb"
+  },
+  "components": [
+    {
+      "item": "createlitho:stacked_vram_chip"
+    },
+    {
+      "item": "createlitho:stacked_vram_chip"
+    },
+    {
+      "item": "createlitho:graphics_chip"
+    },
+    {
+      "item": "createlitho:heatsink"
+    },
+    {
+      "item": "createlitho:crystal_oscillator"
+    },
+    {
+      "item": "createlitho:capacitor"
+    },
+    {
+      "item": "createlitho:capacitor"
+    },
+    {
+      "item": "createlitho:card_bracket"
+    }
+  ],
+  "solder": 3,
+  "joints": 20,
+  "hand": false,
+  "result": {
+    "id": "createlitho:accelerated_colour_card"
+  }
+}

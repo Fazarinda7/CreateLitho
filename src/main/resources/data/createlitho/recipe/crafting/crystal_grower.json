@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "create:copper_sheet"
+    },
+    "P": {
+      "item": "create:rope_pulley"
+    },
+    "Q": {
+      "item": "minecraft:quartz_block"
+    },
+    "B": {
+      "item": "create:basin"
+    },
+    "C": {
+      "item": "create:copper_casing"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "QBQ",
+    "CCC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:crystal_grower"
+  }
+}

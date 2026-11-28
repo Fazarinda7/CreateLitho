@@ -1,0 +1,79 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:lead_frame"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 120.0,
+      "id": "createlitho:dip_processor"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_dip_processor"
+        },
+        {
+          "item": "createlitho:dip_processor_die"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_dip_processor"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_dip_processor"
+        },
+        {
+          "item": "createlitho:gold_bonding_wire"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_dip_processor"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_dip_processor"
+        },
+        {
+          "item": "createlitho:molding_compound"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_dip_processor"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_dip_processor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_dip_processor"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_dip_processor"
+  }
+}

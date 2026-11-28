@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "createlitho:ferrite_core"
+    },
+    "W": {
+      "item": "createlitho:copper_wire"
+    }
+  },
+  "pattern": [
+    "FWF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:voice_coil_actuator"
+  }
+}

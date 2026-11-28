@@ -1,0 +1,29 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:patterned_wafer_cpu"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:microprocessor_die",
+      "count": 2
+    },
+    {
+      "id": "createlitho:microprocessor_die",
+      "count": 1,
+      "chance": 0.75
+    },
+    {
+      "id": "createlitho:defective_die",
+      "count": 3
+    },
+    {
+      "id": "createlitho:defective_die",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "processing_time": 300
+}

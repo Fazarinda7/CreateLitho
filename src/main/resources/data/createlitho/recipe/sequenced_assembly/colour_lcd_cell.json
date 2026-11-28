@@ -1,0 +1,104 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:lcd_backplane_tft"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 82.0,
+      "id": "createlitho:colour_lcd_cell"
+    },
+    {
+      "chance": 18,
+      "id": "createlitho:scrap_substrate"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_cell"
+        },
+        {
+          "item": "createlitho:colour_filter_glass"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_cell"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_cell"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 100,
+          "fluid": "createlitho:liquid_crystal"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_cell"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_cell"
+        },
+        {
+          "item": "createlitho:molding_compound"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_cell"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_cell"
+        },
+        {
+          "item": "createlitho:polarizer_film"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_cell"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_colour_lcd_cell"
+        },
+        {
+          "item": "createlitho:polarizer_film"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_colour_lcd_cell"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_colour_lcd_cell"
+  }
+}

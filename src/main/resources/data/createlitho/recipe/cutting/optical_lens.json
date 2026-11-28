@@ -1,0 +1,14 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:polished_quartz_plate"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:optical_lens"
+    }
+  ],
+  "processing_time": 200
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "create:iron_sheet"
+    },
+    "M": {
+      "item": "createlitho:filter_media"
+    }
+  },
+  "pattern": [
+    "SMS",
+    "MMM",
+    "SMS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:hepa_filter"
+  }
+}

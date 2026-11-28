@@ -1,0 +1,17 @@
+{
+  "type": "create:deploying",
+  "keep_held_item": true,
+  "ingredients": [
+    {
+      "item": "createlitho:clean_display_glass"
+    },
+    {
+      "item": "create:sand_paper"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:rubbed_counter_glass"
+    }
+  ]
+}

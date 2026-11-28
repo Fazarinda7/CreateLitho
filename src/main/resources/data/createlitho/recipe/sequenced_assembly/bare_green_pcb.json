@@ -1,0 +1,83 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:copper_clad_laminate"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 120.0,
+      "id": "createlitho:bare_green_pcb"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_green_pcb"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_green_pcb"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_green_pcb"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 50,
+          "fluid": "createlitho:photoresist"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_green_pcb"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_green_pcb"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 100,
+          "fluid": "createlitho:sulfuric_acid"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_green_pcb"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_green_pcb"
+        },
+        {
+          "item": "minecraft:green_dye"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_green_pcb"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_green_pcb"
+  }
+}

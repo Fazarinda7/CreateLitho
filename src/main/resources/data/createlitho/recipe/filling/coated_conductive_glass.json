@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "createlitho:conductive_glass"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 50,
+      "fluid": "createlitho:photoresist"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:coated_conductive_glass"
+    }
+  ]
+}

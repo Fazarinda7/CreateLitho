@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "createlitho:block/sputter_chamber"
+    },
+    "facing=east": {
+      "model": "createlitho:block/sputter_chamber",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "createlitho:block/sputter_chamber",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "createlitho:block/sputter_chamber",
+      "y": 270
+    }
+  }
+}

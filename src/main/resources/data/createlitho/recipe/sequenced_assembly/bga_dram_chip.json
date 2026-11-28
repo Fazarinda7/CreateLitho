@@ -1,0 +1,83 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:processor_substrate"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 88.0,
+      "id": "createlitho:bga_dram_chip"
+    },
+    {
+      "chance": 12,
+      "id": "createlitho:defective_die"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_bga_dram_chip"
+        },
+        {
+          "item": "createlitho:hd_dram_die"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_bga_dram_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_bga_dram_chip"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_bga_dram_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_bga_dram_chip"
+        },
+        {
+          "item": "createlitho:molding_compound"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_bga_dram_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_bga_dram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_bga_dram_chip"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_bga_dram_chip"
+  }
+}

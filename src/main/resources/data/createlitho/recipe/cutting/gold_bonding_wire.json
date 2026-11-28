@@ -1,0 +1,14 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "create:golden_sheet"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:gold_bonding_wire",
+      "count": 6
+    }
+  ]
+}

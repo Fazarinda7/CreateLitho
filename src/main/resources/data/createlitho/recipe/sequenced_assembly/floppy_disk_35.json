@@ -1,0 +1,83 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:floppy_shell"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 95.0,
+      "id": "createlitho:floppy_disk_35"
+    },
+    {
+      "chance": 5,
+      "id": "createlitho:floppy_shell"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_floppy_disk_35"
+        },
+        {
+          "item": "createlitho:floppy_cookie"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_floppy_disk_35"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_floppy_disk_35"
+        },
+        {
+          "tag": "c:nuggets/iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_floppy_disk_35"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_floppy_disk_35"
+        },
+        {
+          "item": "create:iron_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_floppy_disk_35"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_floppy_disk_35"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_floppy_disk_35"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_floppy_disk_35"
+  }
+}

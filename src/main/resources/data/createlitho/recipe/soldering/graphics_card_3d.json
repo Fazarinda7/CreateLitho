@@ -1,0 +1,38 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:bare_blue_pcb"
+  },
+  "components": [
+    {
+      "item": "createlitho:bga_vram_chip"
+    },
+    {
+      "item": "createlitho:bga_vram_chip"
+    },
+    {
+      "item": "createlitho:gpu_chip"
+    },
+    {
+      "item": "createlitho:graphics_cooler"
+    },
+    {
+      "item": "createlitho:capacitor"
+    },
+    {
+      "item": "createlitho:capacitor"
+    },
+    {
+      "item": "createlitho:resistor"
+    },
+    {
+      "item": "createlitho:card_bracket"
+    }
+  ],
+  "solder": 4,
+  "joints": 24,
+  "hand": false,
+  "result": {
+    "id": "createlitho:graphics_card_3d"
+  }
+}

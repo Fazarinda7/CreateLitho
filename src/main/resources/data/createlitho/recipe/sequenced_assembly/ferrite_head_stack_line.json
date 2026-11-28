@@ -1,0 +1,87 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:head_arm"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 90.0,
+      "id": "createlitho:ferrite_head_stack"
+    },
+    {
+      "chance": 10.0,
+      "id": "createlitho:electronic_scrap"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_ferrite_head_stack"
+        },
+        {
+          "item": "createlitho:ferrite_head"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_ferrite_head_stack"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_ferrite_head_stack"
+        },
+        {
+          "item": "createlitho:copper_wire"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_ferrite_head_stack"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_ferrite_head_stack"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_ferrite_head_stack"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_ferrite_head_stack"
+        },
+        {
+          "item": "createlitho:soldering_iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_ferrite_head_stack"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_ferrite_head_stack"
+  }
+}

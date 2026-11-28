@@ -1,0 +1,199 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:bare_blue_pcb"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 75.0,
+      "id": "createlitho:graphics_card_3d"
+    },
+    {
+      "chance": 25.0,
+      "id": "createlitho:electronic_scrap"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_graphics_card_3d"
+        },
+        {
+          "item": "createlitho:bga_vram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_graphics_card_3d"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_graphics_card_3d"
+        },
+        {
+          "item": "createlitho:bga_vram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_graphics_card_3d"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_graphics_card_3d"
+        },
+        {
+          "item": "createlitho:gpu_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_graphics_card_3d"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_graphics_card_3d"
+        },
+        {
+          "item": "createlitho:graphics_cooler"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_graphics_card_3d"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_graphics_card_3d"
+        },
+        {
+          "item": "createlitho:capacitor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_graphics_card_3d"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_graphics_card_3d"
+        },
+        {
+          "item": "createlitho:capacitor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_graphics_card_3d"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_graphics_card_3d"
+        },
+        {
+          "item": "createlitho:resistor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_graphics_card_3d"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_graphics_card_3d"
+        },
+        {
+          "item": "createlitho:card_bracket"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_graphics_card_3d"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_graphics_card_3d"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_graphics_card_3d"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_graphics_card_3d"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_graphics_card_3d"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_graphics_card_3d"
+        },
+        {
+          "item": "createlitho:soldering_iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_graphics_card_3d"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_graphics_card_3d"
+  }
+}

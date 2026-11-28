@@ -1,0 +1,20 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "createlitho:glass_fiber"
+    },
+    {
+      "item": "createlitho:glass_fiber"
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:filter_media",
+      "count": 2
+    }
+  ]
+}

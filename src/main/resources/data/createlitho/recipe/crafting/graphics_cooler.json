@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "create:propeller"
+    },
+    "H": {
+      "item": "createlitho:heatsink"
+    }
+  },
+  "pattern": [
+    "P",
+    "H"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:graphics_cooler"
+  }
+}

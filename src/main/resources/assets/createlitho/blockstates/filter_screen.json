@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "createlitho:block/filter_screen"
+    }
+  }
+}

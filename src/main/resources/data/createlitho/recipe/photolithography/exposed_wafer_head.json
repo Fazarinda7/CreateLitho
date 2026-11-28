@@ -1,0 +1,14 @@
+{
+  "type": "createlitho:photolithography",
+  "ingredient": {
+    "item": "createlitho:coated_magnetic_wafer"
+  },
+  "mask": {
+    "item": "createlitho:head_reticle"
+  },
+  "resolution": "submicron",
+  "processing_time": 600,
+  "result": {
+    "id": "createlitho:exposed_wafer_head"
+  }
+}

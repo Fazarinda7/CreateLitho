@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "createlitho:display_glass"
+    },
+    "C": {
+      "item": "createlitho:ccfl_lamp"
+    },
+    "S": {
+      "item": "create:iron_sheet"
+    }
+  },
+  "pattern": [
+    "G",
+    "C",
+    "S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:backlight_panel"
+  }
+}

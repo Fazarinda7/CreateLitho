@@ -1,0 +1,83 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:lead_frame"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 92.0,
+      "id": "createlitho:dip_dram_chip"
+    },
+    {
+      "chance": 8,
+      "id": "createlitho:defective_die"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_dip_dram_chip"
+        },
+        {
+          "item": "createlitho:dram_die"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_dip_dram_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_dip_dram_chip"
+        },
+        {
+          "item": "createlitho:gold_bonding_wire"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_dip_dram_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_dip_dram_chip"
+        },
+        {
+          "item": "createlitho:molding_compound"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_dip_dram_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_dip_dram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_dip_dram_chip"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_dip_dram_chip"
+  }
+}

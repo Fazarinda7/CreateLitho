@@ -1,0 +1,67 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:tsop_vram_chip"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 90.0,
+      "id": "createlitho:stacked_vram_chip"
+    },
+    {
+      "chance": 10,
+      "id": "createlitho:defective_die"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_stacked_vram_chip"
+        },
+        {
+          "item": "createlitho:tsop_vram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_stacked_vram_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_stacked_vram_chip"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_stacked_vram_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_stacked_vram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_stacked_vram_chip"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_stacked_vram_chip"
+  }
+}

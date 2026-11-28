@@ -1,0 +1,87 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:head_arm"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 85.0,
+      "id": "createlitho:thin_film_head_stack"
+    },
+    {
+      "chance": 15.0,
+      "id": "createlitho:electronic_scrap"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_thin_film_head_stack"
+        },
+        {
+          "item": "createlitho:thin_film_head"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_thin_film_head_stack"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_thin_film_head_stack"
+        },
+        {
+          "item": "createlitho:gold_bonding_wire"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_thin_film_head_stack"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_thin_film_head_stack"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_thin_film_head_stack"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_thin_film_head_stack"
+        },
+        {
+          "item": "createlitho:soldering_iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_thin_film_head_stack"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_thin_film_head_stack"
+  }
+}

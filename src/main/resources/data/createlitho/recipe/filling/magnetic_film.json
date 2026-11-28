@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "createlitho:polymer_film"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 25,
+      "fluid": "createlitho:magnetic_slurry"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:magnetic_film"
+    }
+  ]
+}

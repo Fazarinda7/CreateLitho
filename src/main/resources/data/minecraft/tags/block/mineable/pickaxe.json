@@ -1,0 +1,11 @@
+{
+  "values": [
+    "createlitho:crystal_grower",
+    "createlitho:contact_aligner",
+    "createlitho:duv_stepper",
+    "createlitho:euv_scanner",
+    "createlitho:sputter_chamber",
+    "createlitho:fan_filter_unit",
+    "createlitho:filter_screen"
+  ]
+}

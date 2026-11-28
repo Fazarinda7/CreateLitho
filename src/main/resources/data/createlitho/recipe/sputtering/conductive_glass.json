@@ -1,0 +1,13 @@
+{
+  "type": "createlitho:sputtering",
+  "ingredient": {
+    "item": "createlitho:clean_display_glass"
+  },
+  "target": {
+    "item": "createlitho:zinc_oxide_target"
+  },
+  "processing_time": 300,
+  "result": {
+    "id": "createlitho:conductive_glass"
+  }
+}

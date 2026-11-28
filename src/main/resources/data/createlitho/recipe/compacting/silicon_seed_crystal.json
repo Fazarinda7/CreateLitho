@@ -1,0 +1,23 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "createlitho:polysilicon"
+    },
+    {
+      "item": "createlitho:polysilicon"
+    },
+    {
+      "item": "createlitho:polysilicon"
+    },
+    {
+      "item": "createlitho:polysilicon"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:silicon_seed_crystal"
+    }
+  ],
+  "heat_requirement": "superheated"
+}

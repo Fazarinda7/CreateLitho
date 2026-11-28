@@ -1,0 +1,84 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:thin_lead_frame"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 92.0,
+      "id": "createlitho:lcd_driver_chip",
+      "count": 2
+    },
+    {
+      "chance": 8,
+      "id": "createlitho:defective_die"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_lcd_driver_chip"
+        },
+        {
+          "item": "createlitho:logic_die"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_lcd_driver_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_lcd_driver_chip"
+        },
+        {
+          "item": "createlitho:gold_bonding_wire"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_lcd_driver_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_lcd_driver_chip"
+        },
+        {
+          "item": "createlitho:molding_compound"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_lcd_driver_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_lcd_driver_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_lcd_driver_chip"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_lcd_driver_chip"
+  }
+}

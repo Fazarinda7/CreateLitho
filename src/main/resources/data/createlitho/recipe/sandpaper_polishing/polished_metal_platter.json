@@ -1,0 +1,13 @@
+{
+  "type": "create:sandpaper_polishing",
+  "ingredients": [
+    {
+      "item": "createlitho:metal_platter_blank"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:polished_metal_platter"
+    }
+  ]
+}

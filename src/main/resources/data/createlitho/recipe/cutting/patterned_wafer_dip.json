@@ -1,0 +1,28 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:patterned_wafer_dip"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:dip_processor_die",
+      "count": 5
+    },
+    {
+      "id": "createlitho:logic_die",
+      "count": 4
+    },
+    {
+      "id": "createlitho:defective_die",
+      "count": 2
+    },
+    {
+      "id": "createlitho:defective_die",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "processing_time": 300
+}

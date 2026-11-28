@@ -1,0 +1,101 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:processor_substrate"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 85.0,
+      "id": "createlitho:gpu_chip"
+    },
+    {
+      "chance": 15,
+      "id": "createlitho:defective_die"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_gpu_chip"
+        },
+        {
+          "item": "createlitho:gpu_die"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_gpu_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_gpu_chip"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_gpu_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_gpu_chip"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 25,
+          "fluid": "createlitho:photoresist"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_gpu_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_gpu_chip"
+        },
+        {
+          "item": "createlitho:integrated_heat_spreader"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_gpu_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_gpu_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_gpu_chip"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_gpu_chip"
+  }
+}

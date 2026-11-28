@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "createlitho:metallurgical_silicon"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:silicon_dust"
+    }
+  ],
+  "processing_time": 200
+}

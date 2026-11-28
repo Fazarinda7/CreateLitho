@@ -1,0 +1,17 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:ferrite_core"
+  },
+  "components": [
+    {
+      "item": "createlitho:copper_wire"
+    }
+  ],
+  "solder": 1,
+  "joints": 2,
+  "hand": true,
+  "result": {
+    "id": "createlitho:ferrite_head"
+  }
+}

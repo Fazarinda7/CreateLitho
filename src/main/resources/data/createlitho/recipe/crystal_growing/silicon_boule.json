@@ -1,0 +1,20 @@
+{
+  "type": "createlitho:crystal_growing",
+  "ingredients": [
+    {
+      "item": "createlitho:polysilicon",
+      "count": 4
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "seed": {
+    "item": "createlitho:silicon_seed_crystal"
+  },
+  "heat_requirement": "heated",
+  "processing_time": 1200,
+  "result": {
+    "id": "createlitho:silicon_boule"
+  }
+}

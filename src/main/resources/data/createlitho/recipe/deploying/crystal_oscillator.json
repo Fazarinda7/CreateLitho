@@ -1,0 +1,17 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "create:iron_sheet"
+    },
+    {
+      "item": "createlitho:quartz_plate"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:crystal_oscillator",
+      "count": 2
+    }
+  ]
+}

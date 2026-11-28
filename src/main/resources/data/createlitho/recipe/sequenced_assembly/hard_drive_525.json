@@ -1,0 +1,67 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:clean_hda_525"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 90.0,
+      "id": "createlitho:hard_drive_525"
+    },
+    {
+      "chance": 10,
+      "id": "createlitho:electronic_scrap"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hard_drive_525"
+        },
+        {
+          "item": "createlitho:hdd_cover"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hard_drive_525"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hard_drive_525"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hard_drive_525"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_hard_drive_525"
+        },
+        {
+          "item": "createlitho:drive_controller_board"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_hard_drive_525"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_hard_drive_525"
+  }
+}

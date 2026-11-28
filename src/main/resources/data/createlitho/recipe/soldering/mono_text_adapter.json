@@ -1,0 +1,38 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:bare_green_pcb"
+  },
+  "components": [
+    {
+      "item": "createlitho:dip_vram_chip"
+    },
+    {
+      "item": "createlitho:dip_vram_chip"
+    },
+    {
+      "item": "createlitho:video_controller_chip"
+    },
+    {
+      "item": "createlitho:logic_chip"
+    },
+    {
+      "item": "createlitho:logic_chip"
+    },
+    {
+      "item": "createlitho:logic_chip"
+    },
+    {
+      "item": "createlitho:crystal_oscillator"
+    },
+    {
+      "item": "createlitho:card_bracket"
+    }
+  ],
+  "solder": 4,
+  "joints": 20,
+  "hand": false,
+  "result": {
+    "id": "createlitho:mono_text_adapter"
+  }
+}

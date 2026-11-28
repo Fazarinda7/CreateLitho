@@ -1,0 +1,29 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:patterned_wafer_memory"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:memory_die",
+      "count": 3
+    },
+    {
+      "id": "createlitho:memory_die",
+      "count": 2,
+      "chance": 0.5
+    },
+    {
+      "id": "createlitho:defective_die",
+      "count": 2
+    },
+    {
+      "id": "createlitho:defective_die",
+      "count": 2,
+      "chance": 0.5
+    }
+  ],
+  "processing_time": 300
+}

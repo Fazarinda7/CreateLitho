@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "createlitho:scrap_boule"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:polysilicon",
+      "count": 2
+    },
+    {
+      "id": "createlitho:silicon_dust",
+      "count": 2,
+      "chance": 0.5
+    }
+  ]
+}

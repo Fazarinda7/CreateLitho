@@ -1,0 +1,14 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:bare_blue_pcb"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:dimm_pcb",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "tag": "c:slime_balls"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:polymer_film",
+      "count": 2
+    }
+  ],
+  "heat_requirement": "heated"
+}

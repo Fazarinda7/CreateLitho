@@ -1,0 +1,13 @@
+{
+  "type": "createlitho:air_shower",
+  "ingredients": [
+    {
+      "item": "createlitho:rubbed_counter_glass"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:clean_counter_glass"
+    }
+  ]
+}

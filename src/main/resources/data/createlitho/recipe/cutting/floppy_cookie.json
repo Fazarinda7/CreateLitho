@@ -1,0 +1,14 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:magnetic_film"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:floppy_cookie",
+      "count": 2
+    }
+  ]
+}

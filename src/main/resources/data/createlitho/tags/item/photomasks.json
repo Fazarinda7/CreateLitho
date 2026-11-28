@@ -1,0 +1,16 @@
+{
+  "values": [
+    "createlitho:dip_photomask",
+    "createlitho:memory_reticle",
+    "createlitho:cpu_euv_reticle",
+    "createlitho:dram_photomask",
+    "createlitho:video_photomask",
+    "createlitho:segment_lcd_photomask",
+    "createlitho:matrix_lcd_photomask",
+    "createlitho:graphics_reticle",
+    "createlitho:head_reticle",
+    "createlitho:tft_reticle",
+    "createlitho:dram_euv_reticle",
+    "createlitho:gpu_euv_reticle"
+  ]
+}

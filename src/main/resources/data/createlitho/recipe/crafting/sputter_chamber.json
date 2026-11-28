@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "create:copper_casing"
+    },
+    "T": {
+      "item": "create:fluid_tank"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "M": {
+      "item": "create:mechanical_pump"
+    }
+  },
+  "pattern": [
+    "CTC",
+    "EPE",
+    "CMC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:sputter_chamber"
+  }
+}

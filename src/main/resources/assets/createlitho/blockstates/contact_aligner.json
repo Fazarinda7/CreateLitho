@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "createlitho:block/contact_aligner"
+    },
+    "facing=east": {
+      "model": "createlitho:block/contact_aligner",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "createlitho:block/contact_aligner",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "createlitho:block/contact_aligner",
+      "y": 270
+    }
+  }
+}

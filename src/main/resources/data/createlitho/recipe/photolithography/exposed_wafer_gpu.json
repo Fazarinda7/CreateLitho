@@ -1,0 +1,14 @@
+{
+  "type": "createlitho:photolithography",
+  "ingredient": {
+    "item": "createlitho:coated_silicon_wafer"
+  },
+  "mask": {
+    "item": "createlitho:gpu_euv_reticle"
+  },
+  "resolution": "nanoscale",
+  "processing_time": 900,
+  "result": {
+    "id": "createlitho:exposed_wafer_gpu"
+  }
+}

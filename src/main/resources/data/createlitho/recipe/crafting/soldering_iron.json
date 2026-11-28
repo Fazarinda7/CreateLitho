@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": {
+      "item": "create:copper_nugget"
+    },
+    "W": {
+      "item": "createlitho:copper_wire"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "  N",
+    " W ",
+    "S  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:soldering_iron"
+  }
+}

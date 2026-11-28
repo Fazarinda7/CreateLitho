@@ -1,0 +1,104 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:lcd_backplane_segment"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 90.0,
+      "id": "createlitho:segment_lcd"
+    },
+    {
+      "chance": 10,
+      "id": "createlitho:electronic_scrap"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_segment_lcd"
+        },
+        {
+          "item": "createlitho:clean_counter_glass"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_segment_lcd"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_segment_lcd"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 50,
+          "fluid": "createlitho:liquid_crystal"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_segment_lcd"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_segment_lcd"
+        },
+        {
+          "item": "createlitho:molding_compound"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_segment_lcd"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_segment_lcd"
+        },
+        {
+          "item": "createlitho:polarizer_film"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_segment_lcd"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_segment_lcd"
+        },
+        {
+          "item": "createlitho:logic_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_segment_lcd"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_segment_lcd"
+  }
+}

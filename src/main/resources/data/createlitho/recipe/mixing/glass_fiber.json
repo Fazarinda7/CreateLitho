@@ -1,0 +1,15 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "c:glass_blocks"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:glass_fiber",
+      "count": 4
+    }
+  ],
+  "heat_requirement": "heated"
+}

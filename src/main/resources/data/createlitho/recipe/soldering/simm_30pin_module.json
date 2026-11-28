@@ -1,0 +1,29 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:module_pcb"
+  },
+  "components": [
+    {
+      "item": "createlitho:soj_dram_chip"
+    },
+    {
+      "item": "createlitho:soj_dram_chip"
+    },
+    {
+      "item": "createlitho:soj_dram_chip"
+    },
+    {
+      "item": "createlitho:soj_dram_chip"
+    },
+    {
+      "item": "createlitho:capacitor"
+    }
+  ],
+  "solder": 2,
+  "joints": 10,
+  "hand": false,
+  "result": {
+    "id": "createlitho:simm_30pin_module"
+  }
+}

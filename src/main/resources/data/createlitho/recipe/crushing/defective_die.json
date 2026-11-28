@@ -1,0 +1,21 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "createlitho:defective_die"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:silicon_dust"
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "chance": 0.3
+    },
+    {
+      "id": "create:copper_nugget",
+      "chance": 0.3
+    }
+  ]
+}

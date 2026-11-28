@@ -1,0 +1,32 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:bare_green_pcb"
+  },
+  "components": [
+    {
+      "item": "createlitho:logic_chip"
+    },
+    {
+      "item": "createlitho:logic_chip"
+    },
+    {
+      "item": "createlitho:dip_processor"
+    },
+    {
+      "item": "createlitho:dip_dram_chip"
+    },
+    {
+      "item": "createlitho:crystal_oscillator"
+    },
+    {
+      "item": "createlitho:capacitor"
+    }
+  ],
+  "solder": 3,
+  "joints": 14,
+  "hand": false,
+  "result": {
+    "id": "createlitho:drive_controller_board"
+  }
+}

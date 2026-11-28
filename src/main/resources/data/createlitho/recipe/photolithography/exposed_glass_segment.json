@@ -1,0 +1,14 @@
+{
+  "type": "createlitho:photolithography",
+  "ingredient": {
+    "item": "createlitho:coated_conductive_glass"
+  },
+  "mask": {
+    "item": "createlitho:segment_lcd_photomask"
+  },
+  "resolution": "micron",
+  "processing_time": 300,
+  "result": {
+    "id": "createlitho:exposed_glass_segment"
+  }
+}

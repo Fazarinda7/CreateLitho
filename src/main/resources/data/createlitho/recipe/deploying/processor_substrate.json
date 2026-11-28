@@ -1,0 +1,17 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "createlitho:copper_clad_laminate"
+    },
+    {
+      "item": "createlitho:gold_bonding_wire"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:processor_substrate",
+      "count": 2
+    }
+  ]
+}

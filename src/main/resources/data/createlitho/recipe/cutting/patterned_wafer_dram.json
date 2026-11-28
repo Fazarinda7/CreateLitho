@@ -1,0 +1,28 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:patterned_wafer_dram"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:dram_die",
+      "count": 4
+    },
+    {
+      "id": "createlitho:dram_die",
+      "count": 2,
+      "chance": 0.5
+    },
+    {
+      "id": "createlitho:defective_die",
+      "count": 2
+    },
+    {
+      "id": "createlitho:defective_die",
+      "chance": 0.5
+    }
+  ],
+  "processing_time": 300
+}

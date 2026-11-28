@@ -1,0 +1,22 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "createlitho:silicon_dust"
+    },
+    {
+      "item": "createlitho:silicon_dust"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 100,
+      "fluid": "createlitho:sulfuric_acid"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:polysilicon"
+    }
+  ],
+  "heat_requirement": "heated"
+}

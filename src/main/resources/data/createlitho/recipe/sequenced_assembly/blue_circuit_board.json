@@ -1,0 +1,114 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createlitho:bare_blue_pcb"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 120.0,
+      "id": "createlitho:blue_circuit_board"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_blue_circuit_board"
+        },
+        {
+          "item": "createlitho:microprocessor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_blue_circuit_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_blue_circuit_board"
+        },
+        {
+          "item": "createlitho:tsop_dram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_blue_circuit_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_blue_circuit_board"
+        },
+        {
+          "item": "createlitho:tsop_dram_chip"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_blue_circuit_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_blue_circuit_board"
+        },
+        {
+          "item": "createlitho:capacitor"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_blue_circuit_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_blue_circuit_board"
+        },
+        {
+          "item": "createlitho:crystal_oscillator"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_blue_circuit_board"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createlitho:incomplete_blue_circuit_board"
+        },
+        {
+          "item": "createlitho:solder"
+        }
+      ],
+      "results": [
+        {
+          "id": "createlitho:incomplete_blue_circuit_board"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createlitho:incomplete_blue_circuit_board"
+  }
+}

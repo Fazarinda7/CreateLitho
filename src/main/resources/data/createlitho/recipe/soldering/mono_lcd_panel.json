@@ -1,0 +1,26 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:mono_lcd_cell"
+  },
+  "components": [
+    {
+      "item": "createlitho:lcd_driver_chip"
+    },
+    {
+      "item": "createlitho:lcd_driver_chip"
+    },
+    {
+      "item": "createlitho:backlight_panel"
+    },
+    {
+      "item": "createlitho:capacitor"
+    }
+  ],
+  "solder": 2,
+  "joints": 12,
+  "hand": false,
+  "result": {
+    "id": "createlitho:mono_lcd_panel"
+  }
+}

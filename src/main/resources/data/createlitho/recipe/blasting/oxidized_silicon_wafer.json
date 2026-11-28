@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "createlitho:polished_silicon_wafer"
+  },
+  "result": {
+    "id": "createlitho:oxidized_silicon_wafer"
+  }
+}

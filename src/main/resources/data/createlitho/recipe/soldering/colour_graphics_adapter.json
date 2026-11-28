@@ -1,0 +1,38 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:bare_blue_pcb"
+  },
+  "components": [
+    {
+      "item": "createlitho:tsop_vram_chip"
+    },
+    {
+      "item": "createlitho:tsop_vram_chip"
+    },
+    {
+      "item": "createlitho:graphics_chip"
+    },
+    {
+      "item": "createlitho:crystal_oscillator"
+    },
+    {
+      "item": "createlitho:capacitor"
+    },
+    {
+      "item": "createlitho:capacitor"
+    },
+    {
+      "item": "createlitho:resistor"
+    },
+    {
+      "item": "createlitho:card_bracket"
+    }
+  ],
+  "solder": 3,
+  "joints": 18,
+  "hand": false,
+  "result": {
+    "id": "createlitho:colour_graphics_adapter"
+  }
+}

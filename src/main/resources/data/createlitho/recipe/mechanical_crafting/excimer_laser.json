@@ -1,0 +1,32 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "create:brass_sheet"
+    },
+    "G": {
+      "tag": "c:dusts/glowstone"
+    },
+    "T": {
+      "item": "create:electron_tube"
+    },
+    "L": {
+      "item": "createlitho:optical_lens"
+    },
+    "C": {
+      "item": "createlitho:capacitor"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "TLT",
+    "SCS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:excimer_laser"
+  },
+  "show_notification": false
+}

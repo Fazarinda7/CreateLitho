@@ -1,0 +1,13 @@
+{
+  "type": "createlitho:air_shower",
+  "ingredients": [
+    {
+      "item": "createlitho:unsealed_hda_525"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:clean_hda_525"
+    }
+  ]
+}

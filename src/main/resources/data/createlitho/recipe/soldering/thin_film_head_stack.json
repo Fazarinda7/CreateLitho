@@ -1,0 +1,20 @@
+{
+  "type": "createlitho:soldering",
+  "base": {
+    "item": "createlitho:head_arm"
+  },
+  "components": [
+    {
+      "item": "createlitho:thin_film_head"
+    },
+    {
+      "item": "createlitho:gold_bonding_wire"
+    }
+  ],
+  "solder": 1,
+  "joints": 4,
+  "hand": true,
+  "result": {
+    "id": "createlitho:thin_film_head_stack"
+  }
+}

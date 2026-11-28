@@ -1,0 +1,7 @@
+{
+  "values": [
+    "createlitho:dip_processor_die",
+    "createlitho:memory_die",
+    "createlitho:microprocessor_die"
+  ]
+}

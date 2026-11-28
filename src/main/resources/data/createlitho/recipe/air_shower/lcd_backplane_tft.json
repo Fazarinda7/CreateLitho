@@ -1,0 +1,13 @@
+{
+  "type": "createlitho:air_shower",
+  "ingredients": [
+    {
+      "item": "createlitho:rubbed_glass_tft"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:lcd_backplane_tft"
+    }
+  ]
+}

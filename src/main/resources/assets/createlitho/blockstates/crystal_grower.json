@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "createlitho:block/crystal_grower"
+    },
+    "facing=east": {
+      "model": "createlitho:block/crystal_grower",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "createlitho:block/crystal_grower",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "createlitho:block/crystal_grower",
+      "y": 270
+    }
+  }
+}

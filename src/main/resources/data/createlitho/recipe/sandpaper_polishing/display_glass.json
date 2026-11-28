@@ -1,0 +1,13 @@
+{
+  "type": "create:sandpaper_polishing",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_pane"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:display_glass"
+    }
+  ]
+}

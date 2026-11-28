@@ -1,0 +1,14 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createlitho:bare_green_pcb"
+    }
+  ],
+  "results": [
+    {
+      "id": "createlitho:module_pcb",
+      "count": 3
+    }
+  ]
+}
