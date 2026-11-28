@@ -1,6 +1,7 @@
 package dev.createlitho.registry;
 
 import dev.createlitho.CreateLitho;
+import dev.createlitho.content.computer.PcCaseMenu;
 import dev.createlitho.content.solder.SolderingStationMenu;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.inventory.MenuType;
@@ -13,6 +14,9 @@ public final class ModMenus {
 
     public static final DeferredHolder<MenuType<?>, MenuType<SolderingStationMenu>> SOLDERING_STATION =
             MENUS.register("soldering_station", () -> IMenuTypeExtension.create(SolderingStationMenu::new));
+
+    public static final DeferredHolder<MenuType<?>, MenuType<PcCaseMenu>> PC_CASE =
+            MENUS.register("pc_case", () -> IMenuTypeExtension.create(PcCaseMenu::new));
 
     private ModMenus() {}
 }

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "createlitho:block/pc_case_side",
+    "north": "createlitho:block/pc_case_front",
+    "south": "createlitho:block/pc_case_side",
+    "east": "createlitho:block/pc_case_side",
+    "west": "createlitho:block/pc_case_back",
+    "up": "createlitho:block/pc_case_top",
+    "down": "createlitho:block/pc_case_top"
+  }
+}

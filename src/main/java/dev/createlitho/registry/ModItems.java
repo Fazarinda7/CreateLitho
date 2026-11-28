@@ -2,6 +2,7 @@ package dev.createlitho.registry;
 
 import com.simibubi.create.content.processing.sequenced.SequencedAssemblyItem;
 import dev.createlitho.CreateLitho;
+import dev.createlitho.content.computer.FloppyItem;
 import dev.createlitho.content.item.DescribedBlockItem;
 import dev.createlitho.content.item.DescribedItem;
 import dev.createlitho.content.equipment.WearableItem;
@@ -32,6 +33,63 @@ public final class ModItems {
     public static final DeferredItem<DescribedBlockItem> FAN_FILTER_UNIT = block(ModBlocks.FAN_FILTER_UNIT, Rarity.COMMON);
     public static final DeferredItem<DescribedBlockItem> FILTER_SCREEN = block(ModBlocks.FILTER_SCREEN, Rarity.COMMON);
     public static final DeferredItem<DescribedBlockItem> SOLDERING_STATION = block(ModBlocks.SOLDERING_STATION, Rarity.COMMON);
+    public static final DeferredItem<DescribedBlockItem> PC_CASE = block(ModBlocks.PC_CASE, Rarity.COMMON);
+
+    // ---------------------------------------------------------------- computer system
+    // registry paths intentionally equal the core ComponentDef ids (see ComputerParts)
+    public static final DeferredItem<Item> MOTHERBOARD_MK1 = computer("motherboard_mk1", Rarity.COMMON);
+    public static final DeferredItem<Item> MOTHERBOARD_MK2 = computer("motherboard_mk2", Rarity.COMMON);
+    public static final DeferredItem<Item> MOTHERBOARD_MK3 = computer("motherboard_mk3", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> SERVER_MOTHERBOARD = computer("server_motherboard", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> ADVANCED_SERVER_MOTHERBOARD = computer("advanced_server_motherboard", Rarity.RARE);
+
+    public static final DeferredItem<Item> CPU_8088 = computer("cpu_8088", Rarity.COMMON);
+    public static final DeferredItem<Item> CPU_8086 = computer("cpu_8086", Rarity.COMMON);
+    public static final DeferredItem<Item> CPU_386 = computer("cpu_386", Rarity.COMMON);
+    public static final DeferredItem<Item> CPU_486 = computer("cpu_486", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> CPU_PENTIUM = computer("cpu_pentium", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> CPU_PENTIUM_PRO = computer("cpu_pentium_pro", Rarity.RARE);
+    public static final DeferredItem<Item> CPU_XEON = computer("cpu_xeon", Rarity.RARE);
+    public static final DeferredItem<Item> CPU_EPYC = computer("cpu_epyc", Rarity.EPIC);
+
+    public static final DeferredItem<Item> RAM_64K = computer("ram_64k", Rarity.COMMON);
+    public static final DeferredItem<Item> RAM_256K = computer("ram_256k", Rarity.COMMON);
+    public static final DeferredItem<Item> RAM_1024K = computer("ram_1024k", Rarity.COMMON);
+    public static final DeferredItem<Item> RAM_4096K = computer("ram_4096k", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> RAM_16384K = computer("ram_16384k", Rarity.UNCOMMON);
+
+    public static final DeferredItem<Item> HDD_5120K = computer("hdd_5120k", Rarity.COMMON);
+    public static final DeferredItem<Item> HDD_20480K = computer("hdd_20480k", Rarity.COMMON);
+    public static final DeferredItem<Item> HDD_81920K = computer("hdd_81920k", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> SSD_327680K = computer("ssd_327680k", Rarity.RARE);
+
+    public static final DeferredItem<Item> GPU_MONO = computer("gpu_mono", Rarity.COMMON);
+    public static final DeferredItem<Item> GPU_VGA = computer("gpu_vga", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> GPU_SVGA = computer("gpu_svga", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> GPU_SERVER = computer("gpu_server", Rarity.RARE);
+
+    public static final DeferredItem<Item> PSU_150W = computer("psu_150w", Rarity.COMMON);
+    public static final DeferredItem<Item> PSU_300W = computer("psu_300w", Rarity.COMMON);
+    public static final DeferredItem<Item> PSU_500W = computer("psu_500w", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> PSU_SERVER_800W = computer("psu_server_800w", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> PSU_SERVER_800W_PASSIVE = computer("psu_server_800w_passive", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> PSU_SERVER_1200W = computer("psu_server_1200w", Rarity.RARE);
+
+    public static final DeferredItem<Item> COOLER_SOCKET_A = computer("cooler_socket_a", Rarity.COMMON);
+    public static final DeferredItem<Item> COOLER_SOCKET_B = computer("cooler_socket_b", Rarity.COMMON);
+    public static final DeferredItem<Item> SERVER_COOLER_FLAT_1 = computer("server_cooler_flat_1", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> SERVER_COOLER_FLAT_2 = computer("server_cooler_flat_2", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> SERVER_COOLER_FLAT_3 = computer("server_cooler_flat_3", Rarity.RARE);
+
+    public static final DeferredItem<Item> DISK_DRIVE_525 = computer("disk_drive_525", Rarity.COMMON);
+    public static final DeferredItem<Item> DISK_DRIVE_35 = computer("disk_drive_35", Rarity.COMMON);
+    public static final DeferredItem<Item> KEYBOARD = computer("keyboard", Rarity.COMMON);
+    public static final DeferredItem<Item> MOUSE = computer("mouse", Rarity.COMMON);
+
+    public static final DeferredItem<FloppyItem> FLOPPY_525 = add(ITEMS.register("floppy_525",
+            () -> new FloppyItem(new Item.Properties().stacksTo(1))));
+    public static final DeferredItem<FloppyItem> FLOPPY_35 = add(ITEMS.register("floppy_35",
+            () -> new FloppyItem(new Item.Properties().stacksTo(1))));
 
     // ---------------------------------------------------------------- equipment
     public static final DeferredItem<SolderingIronItem> SOLDERING_IRON = add(ITEMS.register("soldering_iron",
@@ -132,6 +190,11 @@ public final class ModItems {
         return add(ITEMS.register(name, () -> new DescribedItem(new Item.Properties().rarity(rarity))));
     }
 
+    /** Computer part: stacks to 1, tooltip via DescribedItem, registry path = core ComponentDef id. */
+    static DeferredItem<Item> computer(String name, Rarity rarity) {
+        return add(ITEMS.register(name, () -> new DescribedItem(new Item.Properties().stacksTo(1).rarity(rarity))));
+    }
+
     static DeferredItem<SequencedAssemblyItem> sequenced(String name) {
         // transitional items are intentionally not shown in the creative tab (same as Create)
         return ITEMS.register(name, () -> new SequencedAssemblyItem(new Item.Properties().stacksTo(1)));
@@ -152,6 +215,7 @@ public final class ModItems {
 
     static {
         GeneratedItems.init();
+        dev.createlitho.content.computer.ComputerParts.init();
     }
 
     private ModItems() {}
