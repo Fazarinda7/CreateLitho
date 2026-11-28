@@ -19,7 +19,7 @@ public record ComputerInputPayload(int containerId, int kind, String text, int d
     public static final StreamCodec<FriendlyByteBuf, ComputerInputPayload> CODEC = StreamCodec.composite(
             ByteBufCodecs.VAR_INT, ComputerInputPayload::containerId,
             ByteBufCodecs.VAR_INT, ComputerInputPayload::kind,
-            net.minecraft.network.codec.StreamCodecs.STRING, ComputerInputPayload::text,
+            StreamCodec.STRING, ComputerInputPayload::text,
             ByteBufCodecs.VAR_INT, ComputerInputPayload::dx,
             ByteBufCodecs.VAR_INT, ComputerInputPayload::dy,
             ComputerInputPayload::new);

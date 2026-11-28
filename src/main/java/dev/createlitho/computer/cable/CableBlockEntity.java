@@ -20,7 +20,6 @@ import java.util.Set;
  */
 public class CableBlockEntity extends BlockEntity {
     private final CableType type;
-    private Set<Direction> connected = EnumSet.noneOf(Direction.class);
 
     public CableBlockEntity(CableType type, net.minecraft.world.level.block.entity.BlockEntityType<?> type_,
                             BlockPos pos, BlockState state) {
@@ -32,31 +31,21 @@ public class CableBlockEntity extends BlockEntity {
         return type;
     }
 
-    @Override
-    public void tick() {
-        if (level == null)
-            return;
-        if (level.isClientSide)
-            return;
-        Set<Direction> now = EnumSet.noneOf(Direction.class);
-        for (Direction dir : Direction.values()) {
-            if (isDevice(level.getBlockEntity(worldPosition.relative(dir))))
-                now.add(dir);
-        }
-        if (!now.equals(connected)) {
-            connected = now;
-            setChanged();
-        }
-    }
-
     private static boolean isDevice(BlockEntity be) {
         return be instanceof ComputerCaseBlockEntity || be instanceof MonitorBlockEntity
                 || be instanceof PowerSupplyBlockEntity || be instanceof KeyboardBlockEntity
                 || be instanceof MouseBlockEntity;
     }
 
+    /** The sides of this cable that are attached to a device (computed on demand, not cached). */
     public Set<Direction> connectedSides() {
-        return connected;
+        if (level == null)
+            return EnumSet.noneOf(Direction.class);
+        Set<Direction> out = EnumSet.noneOf(Direction.class);
+        for (Direction dir : Direction.values())
+            if (isDevice(level.getBlockEntity(worldPosition.relative(dir))))
+                out.add(dir);
+        return out;
     }
 
     /** The block entity on the far side of this cable in the given direction (the direction *from* the cable). */

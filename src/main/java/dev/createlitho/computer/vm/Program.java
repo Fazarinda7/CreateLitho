@@ -2,7 +2,6 @@ package dev.createlitho.computer.vm;
 
 import dev.createlitho.computer.hardware.Language;
 import net.minecraft.nbt.CompoundTag;
-import net.minecraft.nbt.IntList;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -10,8 +9,8 @@ import java.util.List;
 /**
  * A compiled program: an ordered list of instructions plus the memory it is allowed to use.
  *
- * <p>Programs are stored on floppies and hard drives as NBT. The code is a flat {@link IntList} of
- * {@code [opcode, a, b]} triples, so it serializes compactly and deterministically.
+ * <p>Programs are stored on floppies and hard drives as NBT. The code is a flat {@code int[]} of
+ * {@code [opcode, a, b, c]} quadruples, so it serializes compactly and deterministically.
  */
 public final class Program {
     /** Hard cap on program length (instructions) to keep storage and execution bounded. */
@@ -78,7 +77,7 @@ public final class Program {
             flat[i * 4 + 2] = in.b();
             flat[i * 4 + 3] = in.c();
         }
-        tag.putIntList("code", IntList.of(flat));
+        tag.putIntArray("code", flat);
         return tag;
     }
 
@@ -87,11 +86,11 @@ public final class Program {
         Language lang = Language.byId(tag.getString("lang"));
         int memKb = tag.getInt("memKb");
         int entry = tag.getInt("entry");
-        IntList flat = tag.getIntList("code");
-        List<Instruction> code = new ArrayList<>(flat.size() / 4);
-        for (int i = 0; i + 3 < flat.size(); i += 4) {
-            Opcode op = Opcode.byId(flat.get(i));
-            code.add(new Instruction(op, flat.get(i + 1), flat.get(i + 2), flat.get(i + 3)));
+        int[] flat = tag.getIntArray("code");
+        List<Instruction> code = new ArrayList<>(flat.length / 4);
+        for (int i = 0; i + 3 < flat.length; i += 4) {
+            Opcode op = Opcode.byId(flat[i]);
+            code.add(new Instruction(op, flat[i + 1], flat[i + 2], flat[i + 3]));
         }
         return new Program(name, lang, memKb, entry, code);
     }

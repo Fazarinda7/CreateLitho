@@ -17,6 +17,7 @@ import dev.createlitho.computer.monitor.MonitorBlockEntity;
 import dev.createlitho.computer.peripheral.KeyboardBlockEntity;
 import dev.createlitho.computer.peripheral.MouseBlockEntity;
 import dev.createlitho.computer.power.PowerCableBlockEntity;
+import dev.createlitho.computer.power.PowerSupplyBlockEntity;
 import dev.createlitho.computer.storage.FloppyDiskItem;
 import dev.createlitho.computer.storage.HardDriveItem;
 import dev.createlitho.computer.vm.Program;
@@ -416,14 +417,9 @@ public class ComputerCaseBlockEntity extends BlockEntity implements MenuProvider
     }
 
     // ------------------------------------------------------------------ tick
-    @Override
-    public void tick() {
-        if (level == null)
+    public void serverTick() {
+        if (level == null || level.isClientSide)
             return;
-        if (level.isClientSide) {
-            fanAngle += 0.2f;
-            return;
-        }
         updatePower();
         if (powered && motherboard().isPresent() && cpu().isPresent() && hasOs()) {
             if (vm == null || running != true)
@@ -448,6 +444,14 @@ public class ComputerCaseBlockEntity extends BlockEntity implements MenuProvider
             heat = Math.max(0f, heat - 0.1f);
         }
         ioDirty = true;
+        if (powered)
+            fanAngle += 0.15f;
+    }
+
+    /** Sends the current state to clients (triggers the block-entity update packet, which syncs saveAdditional). */
+    public void sendData() {
+        if (level != null && !level.isClientSide)
+            level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState());
     }
 
     private void startVm() {
@@ -462,7 +466,7 @@ public class ComputerCaseBlockEntity extends BlockEntity implements MenuProvider
         running = true;
         sendData();
         if (level != null)
-            level.playSound(null, worldPosition, SoundEvents.ELECTRIC_SPARK, SoundSource.BLOCKS, 0.4f, 0.8f);
+            level.playSound(null, worldPosition, SoundEvents.UI_BUTTON_CLICK.value(), SoundSource.BLOCKS, 0.4f, 0.8f);
     }
 
     public boolean isRunning() {

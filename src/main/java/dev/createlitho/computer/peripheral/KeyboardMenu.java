@@ -1,13 +1,15 @@
 package dev.createlitho.computer.peripheral;
 
+import dev.createlitho.registry.ModMenus;
+import net.minecraft.core.BlockPos;
+import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
-import net.minecraft.world.inventory.container.ContainerLevelAccess;
+import net.minecraft.world.inventory.ContainerLevelAccess;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
-import dev.createlitho.registry.ModMenus;
 
 /** Container for the keyboard GUI: a text field whose contents are queued as key bytes. */
 public class KeyboardMenu extends AbstractContainerMenu {
@@ -18,8 +20,16 @@ public class KeyboardMenu extends AbstractContainerMenu {
         return containerId;
     }
 
+    public KeyboardMenu(int id, Inventory inv, RegistryFriendlyByteBuf buf) {
+        this(id, inv, (KeyboardBlockEntity) inv.player.level().getBlockEntity(readPos(buf)));
+    }
+
+    private static BlockPos readPos(RegistryFriendlyByteBuf buf) {
+        return buf.readBlockPos();
+    }
+
     public KeyboardMenu(int id, Inventory inv, KeyboardBlockEntity keyboard) {
-        super(ModMenus.KEYBOARD.get(), id, inv, keyboard);
+        super(ModMenus.KEYBOARD.get(), id);
         this.keyboard = keyboard;
         // player inventory
         for (int r = 0; r < 3; r++)
@@ -42,7 +52,7 @@ public class KeyboardMenu extends AbstractContainerMenu {
         if (!text.isEmpty()) {
             keyboard.sendText(text);
             text = "";
-            synchronizedChange();
+            setChanged();
         }
     }
 
@@ -55,5 +65,10 @@ public class KeyboardMenu extends AbstractContainerMenu {
     public boolean stillValid(Player player) {
         return ContainerLevelAccess.create(keyboard.getLevel(), keyboard.getBlockPos()).evaluate((level, pos) ->
                 level.getBlockEntity(pos) == keyboard) && keyboard.stillValid(player);
+    }
+
+    @Override
+    public Component getDisplayName() {
+        return Component.translatable("block.createlitho.keyboard");
     }
 }

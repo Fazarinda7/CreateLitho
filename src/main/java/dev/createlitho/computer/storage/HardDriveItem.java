@@ -43,7 +43,10 @@ public class HardDriveItem extends Item {
 
     @Nullable
     private CompoundTag tag(ItemStack stack) {
-        return stack.getTagComponent(TAG_KEY);
+        CompoundTag root = stack.getTag();
+        if (root == null || !root.contains(TAG_KEY))
+            return null;
+        return root.getCompound(TAG_KEY);
     }
 
     @Nullable
@@ -83,8 +86,8 @@ public class HardDriveItem extends Item {
         ListTag files = t.getList(FILES_KEY, CompoundTag.TAG_COMPOUND);
         for (Tag in : files) {
             CompoundTag f = (CompoundTag) in;
-            if (f.getString(NAME_KEY).equals(name))
-                return f.getByteArray(DATA_KEY).getAsByteArray();
+                if (f.getString(NAME_KEY).equals(name))
+                    return f.getByteArray(DATA_KEY);
         }
         return null;
     }
@@ -113,10 +116,10 @@ public class HardDriveItem extends Item {
         if (t == null)
             return 0;
         if (t.contains(OS_KEY))
-            used += t.getCompound(OS_KEY).getIntList("code").size() * 4 / 1024 + 1;
+            used += t.getCompound(OS_KEY).getIntArray("code").length * 4 / 1024 + 1;
         ListTag files = t.getList(FILES_KEY, CompoundTag.TAG_COMPOUND);
         for (Tag in : files) {
-            used += ((CompoundTag) in).getByteArray(DATA_KEY).getAsByteArray().length / 1024;
+            used += ((CompoundTag) in).getByteArray(DATA_KEY).length / 1024;
         }
         return used;
     }
@@ -135,7 +138,7 @@ public class HardDriveItem extends Item {
         CompoundTag t = tag(stack);
         if (t == null) {
             t = new CompoundTag();
-            stack.setTagComponent(TAG_KEY, t);
+            stack.getOrCreateTag().put(TAG_KEY, t);
         }
         return t;
     }

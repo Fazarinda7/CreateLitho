@@ -6,6 +6,9 @@ import dev.createlitho.computer.cable.CableType;
 import dev.createlitho.registry.ModBlockEntities;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
@@ -30,16 +33,52 @@ public class MonitorBlockEntity extends BlockEntity {
     private boolean colourMode;
     private boolean connected;
     private int frameVersion;
+    private int lastSyncedVersion = -1;
 
     public MonitorBlockEntity(BlockPos pos, BlockState state) {
         super(ModBlockEntities.MONITOR.get(), pos, state);
     }
 
-    @Override
-    public void tick() {
-        if (level == null)
+    public void serverTick() {
+        if (level == null || level.isClientSide)
             return;
         refreshConnection();
+        if (frameVersion != lastSyncedVersion) {
+            lastSyncedVersion = frameVersion;
+            sendData();
+        }
+    }
+
+    /** Sends the current frame to clients (triggers the block-entity update packet). */
+    public void sendData() {
+        if (level != null && !level.isClientSide)
+            level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState());
+    }
+
+    @Override
+    public CompoundTag getUpdateTag(HolderLookup.Provider registries) {
+        CompoundTag tag = super.getUpdateTag(registries);
+        tag.putByteArray("fb", framebuffer);
+        tag.putString("text", text.toString());
+        tag.putBoolean("colour", colourMode);
+        tag.putBoolean("connected", connected);
+        tag.putInt("ver", frameVersion);
+        return tag;
+    }
+
+    @Override
+    public void onDataPacket(HolderLookup.Provider registries, ClientboundBlockEntityDataPacket packet) {
+        super.onDataPacket(registries, packet);
+        CompoundTag tag = packet.getTag();
+        byte[] fb = tag.getByteArray("fb");
+        if (fb.length == framebuffer.length)
+            System.arraycopy(fb, 0, framebuffer, 0, fb.length);
+        text.setLength(0);
+        text.append(tag.getString("text"));
+        colourMode = tag.getBoolean("colour");
+        connected = tag.getBoolean("connected");
+        frameVersion = tag.getInt("ver");
+        lastSyncedVersion = frameVersion;
     }
 
     private void refreshConnection() {
@@ -71,7 +110,7 @@ public class MonitorBlockEntity extends BlockEntity {
         for (Direction dir : Direction.values()) {
             BlockEntity be = level.getBlockEntity(worldPosition.relative(dir));
             if (be instanceof CableBlockEntity cable && cable.cableType() == CableType.VIDEO) {
-                if (cable.farDevice(dir) != null && cable.farDevice(dir).getPos().equals(computer))
+                if (cable.farDevice(dir) != null && cable.farDevice(dir).getBlockPos().equals(computer))
                     return true;
             }
         }

@@ -1,13 +1,11 @@
 package dev.createlitho.computer.monitor;
 
-import com.mojang.blaze3d.vertex.BufferBuilder;
-import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.PoseStack;
-import com.mojang.blaze3d.vertex.VertexFormat;
+import com.mojang.blaze3d.vertex.VertexConsumer;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
-import net.minecraft.core.Direction;
+import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 
 /**
  * Renders a monitor's framebuffer (downscaled to a small grid for performance) plus a text overlay drawn with
@@ -18,12 +16,15 @@ public class MonitorRenderer implements BlockEntityRenderer<MonitorBlockEntity> 
     private static final int GRID_H = 24;
     private static final int[] PALETTE = buildPalette();
 
+    public MonitorRenderer(BlockEntityRendererProvider.Context context) {
+    }
+
     @Override
     public void render(MonitorBlockEntity be, float partialTick, PoseStack ms, MultiBufferSource buffer,
                        int packedLight, int packedOverlay) {
         byte[] fb = be.framebuffer();
         boolean colour = be.isColourMode();
-        BufferBuilder bb = buffer.getBuffer(RenderType.solid());
+        VertexConsumer bb = buffer.getBuffer(RenderType.solid());
         // north face: z = 0, screen occupies x 2..14, y 2..14
         for (int gy = 0; gy < GRID_H; gy++) {
             for (int gx = 0; gx < GRID_W; gx++) {
@@ -71,7 +72,7 @@ public class MonitorRenderer implements BlockEntityRenderer<MonitorBlockEntity> 
         }
     }
 
-    private static void quad(BufferBuilder bb, float x0, float y0, float z0, float x1, float y1, float z1,
+    private static void quad(VertexConsumer bb, float x0, float y0, float z0, float x1, float y1, float z1,
                             int rgb, int light, int overlay) {
         int a = (rgb >>> 24) & 0xFF;
         int r = (rgb >>> 16) & 0xFF;

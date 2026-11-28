@@ -64,15 +64,15 @@ public final class ModBlockEntities {
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PowerCableBlockEntity>> POWER_CABLE =
             BLOCK_ENTITIES.register("power_cable", () -> BlockEntityType.Builder.of(
-                    (pos, state) -> new PowerCableBlockEntity(POWER_CABLE.get(), pos, state),
+                    (pos, state) -> new PowerCableBlockEntity(ModBlockEntities.POWER_CABLE.get(), pos, state),
                     ModBlocks.POWER_CABLE.get()).build(null));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CableBlockEntity>> VIDEO_CABLE =
             BLOCK_ENTITIES.register("video_cable", () -> BlockEntityType.Builder.of(
-                    (pos, state) -> new CableBlockEntity(CableType.VIDEO, VIDEO_CABLE.get(), pos, state),
+                    (pos, state) -> new CableBlockEntity(CableType.VIDEO, ModBlockEntities.VIDEO_CABLE.get(), pos, state),
                     ModBlocks.VIDEO_CABLE.get()).build(null));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CableBlockEntity>> LITHLNK_CABLE =
             BLOCK_ENTITIES.register("lithlink_cable", () -> BlockEntityType.Builder.of(
-                    (pos, state) -> new CableBlockEntity(CableType.LITHLNK, LITHLNK_CABLE.get(), pos, state),
+                    (pos, state) -> new CableBlockEntity(CableType.LITHLNK, ModBlockEntities.LITHLNK_CABLE.get(), pos, state),
                     ModBlocks.LITHLNK_CABLE.get()).build(null));
 
     private ModBlockEntities() {}

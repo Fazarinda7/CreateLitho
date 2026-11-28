@@ -29,12 +29,17 @@ public class PowerSupplyBlockEntity extends BlockEntity {
         return spec().map(PsuSpec::activeCooling).orElse(false);
     }
 
-    @Override
-    public void tick() {
-        if (level != null && !level.isClientSide && activeCooling())
+    public void serverTick() {
+        if (level == null || level.isClientSide)
+            return;
+        if (activeCooling())
             fanAngle += 0.3f;
-        else if (level != null && level.isClientSide)
-            fanAngle += 0.15f;
+    }
+
+    /** Sends the current state to clients (triggers the block-entity update packet). */
+    public void sendData() {
+        if (level != null && !level.isClientSide)
+            level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState());
     }
 
     public float getFanAngle() {

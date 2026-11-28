@@ -5,8 +5,10 @@ import dev.createlitho.registry.ModBlockEntities;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.pathfinder.PathComputationType;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
@@ -27,6 +29,13 @@ public class MonitorBlock extends Block implements IBE<MonitorBlockEntity> {
     @Override
     public BlockEntityType<? extends MonitorBlockEntity> getBlockEntityType() {
         return ModBlockEntities.MONITOR.get();
+    }
+
+    @Override
+    public void tick(BlockState state, ServerLevel level, BlockPos pos, BlockEntity blockEntity) {
+        super.tick(state, level, pos, blockEntity);
+        if (blockEntity instanceof MonitorBlockEntity be)
+            be.serverTick();
     }
 
     @Override

@@ -11,6 +11,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.pathfinder.PathComputationType;
 import net.minecraft.world.phys.BlockHitResult;
@@ -36,6 +37,13 @@ public class MouseBlock extends Block implements IBE<MouseBlockEntity> {
     }
 
     @Override
+    public void tick(BlockState state, ServerLevel level, BlockPos pos, BlockEntity blockEntity) {
+        super.tick(state, level, pos, blockEntity);
+        if (blockEntity instanceof MouseBlockEntity be)
+            be.serverTick();
+    }
+
+    @Override
     public MenuProvider getMenuProvider(BlockState state, Level level, BlockPos pos) {
         BlockEntity be = level.getBlockEntity(pos);
         return be instanceof MenuProvider mp ? mp : null;
@@ -47,7 +55,7 @@ public class MouseBlock extends Block implements IBE<MouseBlockEntity> {
             return InteractionResult.SUCCESS;
         BlockEntity be = level.getBlockEntity(pos);
         if (be instanceof MenuProvider mp)
-            player.openContainer(mp);
+            player.openMenu(mp);
         return InteractionResult.sidedSuccess(level.isClientSide);
     }
 

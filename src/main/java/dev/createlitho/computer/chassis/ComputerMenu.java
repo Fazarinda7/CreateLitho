@@ -1,6 +1,8 @@
 package dev.createlitho.computer.chassis;
 
 import dev.createlitho.registry.ModMenus;
+import net.minecraft.core.BlockPos;
+import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
@@ -8,31 +10,43 @@ import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.neoforge.items.ItemStackHandler;
-import net.neoforged.neoforge.items.wrapper.PlayerInventoryWrapper;
+import net.neoforged.neoforge.items.SlotItemHandler;
 
 import static dev.createlitho.computer.chassis.ComputerCaseBlockEntity.SIZE;
 
 /** Container for the computer case GUI: component compartments plus the player inventory. */
 public class ComputerMenu extends AbstractContainerMenu {
     public final ComputerCaseBlockEntity be;
+    private Player playerWhoOpened;
+
+    public ComputerMenu(int id, Inventory inv, RegistryFriendlyByteBuf buf) {
+        this(id, inv, (ComputerCaseBlockEntity) inv.player.level().getBlockEntity(readPos(buf)));
+    }
+
+    private static BlockPos readPos(RegistryFriendlyByteBuf buf) {
+        return buf.readBlockPos();
+    }
 
     public ComputerMenu(int id, Inventory inv, ComputerCaseBlockEntity be) {
-        super(ModMenus.COMPUTER.get(), id, inv, be);
+        super(ModMenus.COMPUTER.get(), id);
         this.be = be;
         this.playerWhoOpened = inv.player;
 
         // component compartments
         ItemStackHandler inv_ = be.inventory;
         for (int i = 0; i < SIZE; i++)
-            addSlot(new Slot(inv_, i, 26 + (i % 2) * 54, 18 + (i / 2) * 18));
+            addSlot(new SlotItemHandler(inv_, i, 26 + (i % 2) * 54, 18 + (i / 2) * 18));
 
         // player inventory
-        addSlot(new Slot(new PlayerInventoryWrapper(inv), 0, 26 + 0 * 54, 134));
-        for (int r = 0; r < 2; r++)
+        for (int r = 0; r < 3; r++)
             for (int c = 0; c < 9; c++)
-                addSlot(new Slot(new PlayerInventoryWrapper(inv), r * 9 + c + 9, 26 + c * 18, 154 + r * 18));
+                addSlot(new Slot(inv, r * 9 + c + 9, 26 + c * 18, 154 + r * 18));
         for (int c = 0; c < 9; c++)
-            addSlot(new Slot(new PlayerInventoryWrapper(inv), c + 27, 26 + c * 18, 172));
+            addSlot(new Slot(inv, c + 27, 26 + c * 18, 172));
+    }
+
+    public int containerId() {
+        return containerId;
     }
 
     public void togglePanel() {
@@ -90,7 +104,4 @@ public class ComputerMenu extends AbstractContainerMenu {
     public Component getDisplayName() {
         return Component.translatable("block.createlitho.computer_case");
     }
-
-    /** The player who opened this container, used for item exchange. */
-    private Player playerWhoOpened;
 }

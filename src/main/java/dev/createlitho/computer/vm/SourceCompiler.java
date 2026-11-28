@@ -44,7 +44,7 @@ public final class SourceCompiler {
         int runtimeStart = cb.size();
         cb.appendRebased(Runtime.printInt(), runtimeStart);
         cb.resolveCalls(runtimeStart);
-        return new Program(name, language, 16, 0, cb.code());
+        return new Program(name, language, 16, 0, cb.code);
     }
 
     // ================================================================== lexer

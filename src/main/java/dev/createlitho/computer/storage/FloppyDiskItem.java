@@ -37,18 +37,23 @@ public class FloppyDiskItem extends Item {
 
     public static final String TAG_KEY = "createlitho:floppy";
 
+    private static @Nullable CompoundTag subTag(ItemStack stack) {
+        CompoundTag tag = stack.getTag();
+        return tag == null || !tag.contains(TAG_KEY) ? null : tag.getCompound(TAG_KEY);
+    }
+
     @Nullable
     public Optional<Program> program(ItemStack stack) {
-        CompoundTag tag = stack.getTagComponent(TAG_KEY);
+        CompoundTag tag = subTag(stack);
         return tag == null ? Optional.empty() : Optional.of(Program.fromTag(tag));
     }
 
     public void setProgram(ItemStack stack, Program program, HolderLookup.Provider registries) {
-        stack.setTagComponent(TAG_KEY, program.toTag());
+        stack.getOrCreateTag().put(TAG_KEY, program.toTag());
     }
 
     public boolean isEmpty(ItemStack stack) {
-        return stack.getTagComponent(TAG_KEY) == null;
+        return subTag(stack) == null;
     }
 
     @Override

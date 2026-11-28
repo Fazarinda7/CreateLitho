@@ -3,8 +3,9 @@ package dev.createlitho.client.screen;
 import dev.createlitho.computer.peripheral.KeyboardMenu;
 import dev.createlitho.network.ComputerInputPayload;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
-import net.minecraft.client.gui.widget.EditBox;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Inventory;
 import net.neoforged.neoforge.network.PacketDistributor;
@@ -25,9 +26,8 @@ public class KeyboardScreen extends AbstractContainerScreen<KeyboardMenu> {
         field = new EditBox(font, leftPos + 8, topPos + 24, imageWidth - 16, 20, Component.translatable("gui.createlitho.keyboard.field"));
         field.setMaxLength(64);
         this.addRenderableWidget(field);
-        this.addRenderableWidget(new net.minecraft.client.gui.components.Button(
-                leftPos + 8, topPos + 52, 60, 20, Component.translatable("gui.createlitho.keyboard.send"),
-                b -> send()));
+        this.addRenderableWidget(Button.builder(Component.translatable("gui.createlitho.keyboard.send"),
+                b -> send()).bounds(leftPos + 8, topPos + 52, 60, 20).build());
     }
 
     private void send() {

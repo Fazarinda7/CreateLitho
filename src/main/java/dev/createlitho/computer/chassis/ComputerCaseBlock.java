@@ -8,10 +8,11 @@ import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
-import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
@@ -28,10 +29,10 @@ import net.minecraft.world.phys.shapes.VoxelShape;
  * or vented) and the case can be painted in the standard Minecraft dye colours.
  */
 public class ComputerCaseBlock extends Block implements IBE<ComputerCaseBlockEntity> {
-    public static final BooleanProperty OPEN = BlockStateProperties.BOOLEAN;
+    public static final BooleanProperty OPEN = BooleanProperty.create("open");
     public static final EnumProperty<Panel> PANEL = EnumProperty.create("panel", Panel.class);
     /** 0..15, one of the standard Minecraft dye colours (no arbitrary mixing). */
-    public static final IntegerProperty COLOR = new IntegerProperty("color", 0, 15);
+    public static final IntegerProperty COLOR = IntegerProperty.create("color");
 
     private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 16, 16);
 
@@ -40,9 +41,14 @@ public class ComputerCaseBlock extends Block implements IBE<ComputerCaseBlockEnt
         registerDefaultState(defaultBlockState().setValue(OPEN, false).setValue(PANEL, Panel.VENTED).setValue(COLOR, 0));
     }
 
-    public enum Panel {
+    public enum Panel implements net.minecraft.util.StringRepresentable {
         CLEAR,
-        VENTED
+        VENTED;
+
+        @Override
+        public String getSerializedName() {
+            return name().toLowerCase(java.util.Locale.ROOT);
+        }
     }
 
     @Override
@@ -68,6 +74,13 @@ public class ComputerCaseBlock extends Block implements IBE<ComputerCaseBlockEnt
     @Override
     public BlockEntityType<? extends ComputerCaseBlockEntity> getBlockEntityType() {
         return ModBlockEntities.COMPUTER_CASE.get();
+    }
+
+    @Override
+    public void tick(BlockState state, ServerLevel level, BlockPos pos, BlockEntity blockEntity) {
+        super.tick(state, level, pos, blockEntity);
+        if (blockEntity instanceof ComputerCaseBlockEntity be)
+            be.serverTick();
     }
 
     @Override

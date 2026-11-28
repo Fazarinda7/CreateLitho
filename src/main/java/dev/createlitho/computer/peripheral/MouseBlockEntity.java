@@ -30,9 +30,8 @@ public class MouseBlockEntity extends BlockEntity implements MenuProvider {
         super(ModBlockEntities.MOUSE.get(), pos, state);
     }
 
-    @Override
-    public void tick() {
-        if (level == null)
+    public void serverTick() {
+        if (level == null || level.isClientSide)
             return;
         boolean was = connected;
         connected = false;
@@ -49,6 +48,12 @@ public class MouseBlockEntity extends BlockEntity implements MenuProvider {
             sendData();
     }
 
+    /** Sends the current state to clients (triggers the block-entity update packet). */
+    public void sendData() {
+        if (level != null && !level.isClientSide)
+            level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState());
+    }
+
     public boolean isConnectedTo(BlockPos computer) {
         if (level == null)
             return false;
@@ -57,7 +62,7 @@ public class MouseBlockEntity extends BlockEntity implements MenuProvider {
             if (be instanceof dev.createlitho.computer.cable.CableBlockEntity cable
                     && cable.cableType() == dev.createlitho.computer.cable.CableType.LITHLNK) {
                 BlockEntity far = cable.farDevice(dir);
-                if (far != null && far.getPos().equals(computer))
+                if (far != null && far.getBlockPos().equals(computer))
                     return true;
             }
         }
