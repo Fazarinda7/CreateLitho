@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "createlitho:processor_substrate"
+    },
+    "B": {
+      "item": "createlitho:blue_circuit_board"
+    },
+    "D": {
+      "item": "createlitho:logic_chip"
+    }
+  },
+  "pattern": [
+    "PBPBPB",
+    "BDBDBDB",
+    "PBPBPB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:server_mb_sp8"
+  }
+}

@@ -5,6 +5,7 @@ import dev.createlitho.client.render.CrystalGrowerRenderer;
 import dev.createlitho.client.render.FanFilterUnitRenderer;
 import dev.createlitho.client.render.PhotolithographRenderer;
 import dev.createlitho.client.render.SputterChamberRenderer;
+import dev.createlitho.computer.monitor.MonitorRenderer;
 import dev.createlitho.registry.ModBlockEntities;
 import dev.createlitho.registry.ModFluids;
 import net.minecraft.resources.ResourceLocation;
@@ -33,6 +34,7 @@ public final class CreateLithoClient {
         event.registerBlockEntityRenderer(ModBlockEntities.PHOTOLITHOGRAPH.get(), PhotolithographRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.SPUTTER_CHAMBER.get(), SputterChamberRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.FAN_FILTER_UNIT.get(), FanFilterUnitRenderer::new);
+        event.registerBlockEntityRenderer(ModBlockEntities.MONITOR.get(), MonitorRenderer::new);
     }
 
     @SubscribeEvent

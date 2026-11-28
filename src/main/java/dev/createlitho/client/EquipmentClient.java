@@ -3,6 +3,9 @@ package dev.createlitho.client;
 import dev.createlitho.CreateLitho;
 import dev.createlitho.client.model.GlassesModel;
 import dev.createlitho.client.model.LabCoatModel;
+import dev.createlitho.client.screen.ComputerScreen;
+import dev.createlitho.client.screen.KeyboardScreen;
+import dev.createlitho.client.screen.MouseScreen;
 import dev.createlitho.client.screen.SolderingStationScreen;
 import dev.createlitho.registry.ModItems;
 import dev.createlitho.registry.ModMenus;
@@ -43,6 +46,9 @@ public final class EquipmentClient {
     @SubscribeEvent
     public static void screens(RegisterMenuScreensEvent event) {
         event.register(ModMenus.SOLDERING_STATION.get(), SolderingStationScreen::new);
+        event.register(ModMenus.COMPUTER.get(), ComputerScreen::new);
+        event.register(ModMenus.KEYBOARD.get(), KeyboardScreen::new);
+        event.register(ModMenus.MOUSE.get(), MouseScreen::new);
     }
 
     @SubscribeEvent

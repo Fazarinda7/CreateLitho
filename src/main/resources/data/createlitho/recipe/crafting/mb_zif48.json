@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "createlitho:processor_substrate"
+    },
+    "B": {
+      "item": "createlitho:bare_green_pcb"
+    },
+    "D": {
+      "item": "createlitho:logic_chip"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "BDB",
+    "PBP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:mb_zif48"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "createlitho:simm_30pin_module"
+    },
+    "C": {
+      "item": "createlitho:logic_chip"
+    }
+  },
+  "pattern": [
+    "M",
+    "C"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:ram_4k"
+  }
+}

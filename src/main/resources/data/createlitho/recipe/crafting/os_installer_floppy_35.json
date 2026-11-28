@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "createlitho:floppy_disk_35"
+    }
+  },
+  "pattern": [
+    "F"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:os_installer_floppy_35"
+  }
+}

@@ -1,6 +1,13 @@
 package dev.createlitho.registry;
 
 import dev.createlitho.CreateLitho;
+import dev.createlitho.computer.case.ComputerCaseBlock;
+import dev.createlitho.computer.cable.CableBlock;
+import dev.createlitho.computer.cable.CableType;
+import dev.createlitho.computer.monitor.MonitorBlock;
+import dev.createlitho.computer.peripheral.KeyboardBlock;
+import dev.createlitho.computer.peripheral.MouseBlock;
+import dev.createlitho.computer.power.PowerSupplyBlock;
 import dev.createlitho.content.clean.FanFilterUnitBlock;
 import dev.createlitho.content.clean.FilterScreenBlock;
 import dev.createlitho.content.grower.CrystalGrowerBlock;
@@ -42,6 +49,39 @@ public final class ModBlocks {
     public static final DeferredBlock<SolderingStationBlock> SOLDERING_STATION = BLOCKS.register("soldering_station",
             () -> new SolderingStationBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(2.0f)
                     .sound(SoundType.WOOD).noOcclusion()));
+
+    // ---------------------------------------------------------------- computers
+    public static final DeferredBlock<ComputerCaseBlock> COMPUTER_CASE = BLOCKS.register("computer_case",
+            () -> new ComputerCaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).strength(3.0f, 6.0f)
+                    .sound(SoundType.METAL).requiresCorrectToolForDrops().noOcclusion()
+                    .isRedstoneConductor((s, l, p) -> false)));
+    public static final DeferredBlock<MonitorBlock> MONITOR = BLOCKS.register("monitor",
+            () -> new MonitorBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).strength(2.0f)
+                    .sound(SoundType.STONE).noOcclusion().isRedstoneConductor((s, l, p) -> false)));
+    public static final DeferredBlock<KeyboardBlock> KEYBOARD = BLOCKS.register("keyboard",
+            () -> new KeyboardBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).strength(2.0f)
+                    .sound(SoundType.WOOD).noOcclusion().isRedstoneConductor((s, l, p) -> false)));
+    public static final DeferredBlock<MouseBlock> MOUSE = BLOCKS.register("mouse",
+            () -> new MouseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).strength(2.0f)
+                    .sound(SoundType.WOOD).noOcclusion().isRedstoneConductor((s, l, p) -> false)));
+    public static final DeferredBlock<PowerSupplyBlock> POWER_SUPPLY = BLOCKS.register("power_supply",
+            () -> new PowerSupplyBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).strength(3.0f, 6.0f)
+                    .sound(SoundType.METAL).requiresCorrectToolForDrops().noOcclusion()
+                    .isRedstoneConductor((s, l, p) -> false)));
+    public static final DeferredBlock<PowerSupplyBlock> SERVER_POWER_SUPPLY = BLOCKS.register("server_power_supply",
+            () -> new PowerSupplyBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).strength(3.0f, 6.0f)
+                    .sound(SoundType.METAL).requiresCorrectToolForDrops().noOcclusion()
+                    .isRedstoneConductor((s, l, p) -> false)));
+
+    public static final DeferredBlock<CableBlock> POWER_CABLE = BLOCKS.register("power_cable",
+            () -> new CableBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW).strength(1.0f)
+                    .sound(SoundType.COPPER).noOcclusion(), CableType.POWER, ModBlockEntities.POWER_CABLE.get()));
+    public static final DeferredBlock<CableBlock> VIDEO_CABLE = BLOCKS.register("video_cable",
+            () -> new CableBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_CYAN).strength(1.0f)
+                    .sound(SoundType.COPPER).noOcclusion(), CableType.VIDEO, ModBlockEntities.VIDEO_CABLE.get()));
+    public static final DeferredBlock<CableBlock> LITHLNK_CABLE = BLOCKS.register("lithlink_cable",
+            () -> new CableBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GREEN).strength(1.0f)
+                    .sound(SoundType.COPPER).noOcclusion(), CableType.LITHLNK, ModBlockEntities.LITHLNK_CABLE.get()));
 
     static {
         for (ModFluids.FluidEntry f : ModFluids.ALL)

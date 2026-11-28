@@ -260,10 +260,10 @@ I("integrated_drive_board", "simple", "UNCOMMON", "Integrated Drive Electronics"
   "The controller lives on the drive itself.", "Контроллер находится прямо на накопителе.")
 S("incomplete_hard_drive_525", "Incomplete 5.25\" Hard Drive", "Незавершённый жёсткий диск 5,25\"")
 S("incomplete_hard_drive_35", "Incomplete 3.5\" Hard Drive", "Незавершённый жёсткий диск 3,5\"")
-I("hard_drive_525", "simple", "RARE", "5.25\" Hard Drive", "Жёсткий диск 5,25\"",
+I("hard_drive_525", "hdd:64", "RARE", "5.25\" Hard Drive", "Жёсткий диск 5,25\"",
   ["Full height, heavy, loud. Metal platters, ferrite heads, stepper motor."],
   ["Полной высоты, тяжёлый и громкий. Металлические диски, ферритовые головки, шаговый двигатель."])
-I("hard_drive_35", "simple", "EPIC", "3.5\" Hard Drive", "Жёсткий диск 3,5\"",
+I("hard_drive_35", "hdd:256", "EPIC", "3.5\" Hard Drive", "Жёсткий диск 3,5\"",
   ["Glass platters, thin-film heads, voice coil. Quick and quiet."],
   ["Стеклянные диски, тонкоплёночные головки, звуковая катушка. Быстрый и тихий."])
 
@@ -276,9 +276,9 @@ I("floppy_jacket", "simple", "COMMON", "Floppy Jacket", "Конверт диск
 I("floppy_shell", "simple", "COMMON", "Floppy Shell", "Корпус дискеты")
 S("incomplete_floppy_disk_525", "Incomplete 5.25\" Floppy Disk", "Незавершённая дискета 5,25\"")
 S("incomplete_floppy_disk_35", "Incomplete 3.5\" Floppy Disk", "Незавершённая дискета 3,5\"")
-I("floppy_disk_525", "simple", "COMMON", "5.25\" Floppy Disk", "Дискета 5,25\"",
+I("floppy_disk_525", "floppy:525:64", "COMMON", "5.25\" Floppy Disk", "Дискета 5,25\"",
   "Truly floppy. Don't bend it.", "Действительно гибкая. Не сгибать.")
-I("floppy_disk_35", "simple", "UNCOMMON", "3.5\" Floppy Disk", "Дискета 3,5\"",
+I("floppy_disk_35", "floppy:35:128", "UNCOMMON", "3.5\" Floppy Disk", "Дискета 3,5\"",
   "Hard shell and a metal shutter.", "Жёсткий корпус и металлическая шторка.")
 I("floppy_drive_525", "simple", "UNCOMMON", "5.25\" Floppy Drive", "Дисковод 5,25\"",
   "Close the latch after inserting the disk.", "После вставки дискеты закройте защёлку.")
@@ -303,3 +303,77 @@ I("colour_lcd_cell", "simple", "UNCOMMON", "Colour TFT Cell", "Цветная TF
 S("incomplete_colour_lcd_panel", "Unsoldered Colour Display", "Непропаянный цветной дисплей", "UNCOMMON")
 I("colour_lcd_panel", "simple", "EPIC", "Colour TFT Panel", "Цветная TFT-панель",
   "One transistor behind every subpixel.", "За каждым субпикселем - свой транзистор.")
+
+# ------------------------------------------------------------------------------------------------ computers
+I("cpu_zif48_1", "simple", "UNCOMMON", "ZIF48 CPU", "ЦП ZIF48",
+  ["Oldest processor: supports assembly, Rust and Lua.", "Runs the operating system and any program."],
+  ["Старейший процессор: поддерживает ассемблер, Rust и Lua.", "Запускает операционную систему и любые программы."])
+I("cpu_zif64_1", "simple", "UNCOMMON", "ZIF64 CPU v1", "ЦП ZIF64 v1",
+  ["Supports assembly, Rust and Lua. A little faster than the ZIF48."],
+  ["Поддерживает ассемблер, Rust и Lua. Немного быстрее ZIF48."])
+I("cpu_zif64_2", "simple", "RARE", "ZIF64 CPU v2", "ЦП ZIF64 v2",
+  ["Assembly only - no Rust, no Lua. Needs a ZIF64 cooler."],
+  ["Только ассемблер, без Rust и Lua. Требует кулер ZIF64."])
+I("cpu_zif128_2", "simple", "RARE", "ZIF128 CPU v2", "ЦП ZIF128 v2",
+  ["Assembly only. Needs a ZIF128 cooler."],
+  ["Только ассемблер. Требует кулер ZIF128."])
+I("cpu_zif128_3", "simple", "EPIC", "ZIF128 CPU v3", "ЦП ZIF128 v3",
+  ["Assembly only. The fastest consumer chip. Needs a ZIF128 cooler."],
+  ["Только ассемблер. Самый быстрый потребительский чип. Требует кулер ZIF128."])
+I("server_cpu_sp6_2", "simple", "RARE", "Server CPU SP6 v2", "Серверный ЦП SP6 v2",
+  ["Server socket. Assembly only. Runs one or two per server board."],
+  ["Серверный разъём. Только ассемблер. Идёт по два на серверную плату."])
+I("server_cpu_sp8_3", "simple", "EPIC", "Server CPU SP8 v3", "Серверный ЦП SP8 v3",
+  ["Server socket. Assembly only. The most powerful processor."],
+  ["Серверный разъём. Только ассемблер. Самый мощный процессор."])
+I("mb_zif48", "simple", "UNCOMMON", "ZIF48 Motherboard", "Плата ZIF48",
+  ["2 RAM slots, 1 expansion slot. Cheap and simple."],
+  ["2 слота RAM, 1 слот расширения. Простая и дешёвая."])
+I("mb_zif64", "simple", "RARE", "ZIF64 Motherboard", "Плата ZIF64",
+  ["4 RAM slots, 2 expansion slots."],
+  ["4 слота RAM, 2 слота расширения."])
+I("mb_zif128", "simple", "EPIC", "ZIF128 Motherboard", "Плата ZIF128",
+  ["8 RAM slots, 3 expansion slots."],
+  ["8 слотов RAM, 3 слота расширения."])
+I("server_mb_sp6", "simple", "EPIC", "Server Motherboard SP6", "Серверная плата SP6",
+  ["2 CPU sockets, 8 RAM slots, 2 expansion slots."],
+  ["2 разъёма ЦП, 8 слотов RAM, 2 слота расширения."])
+I("server_mb_sp8", "simple", "EPIC", "Server Motherboard SP8", "Серверная плата SP8",
+  ["2 CPU sockets, 16 RAM slots, 3 expansion slots."],
+  ["2 разъёма ЦП, 16 слотов RAM, 3 слота расширения."])
+I("ram_4k", "simple", "COMMON", "4 KB RAM Module", "Модуль RAM 4 КБ",
+  ["Older memory. Fits any board."],
+  ["Старая память. Подходит для любой платы."])
+I("ram_8k", "simple", "UNCOMMON", "8 KB RAM Module", "Модуль RAM 8 КБ",
+  ["Older memory. Fits any board."],
+  ["Старая память. Подходит для любой платы."])
+I("ram_16k", "simple", "UNCOMMON", "16 KB RAM Module", "Модуль RAM 16 КБ",
+  ["Newer memory. Only fits ZIF64 and newer boards."],
+  ["Более новая память. Подходит только для плат ZIF64 и новее."])
+I("ram_32k", "simple", "RARE", "32 KB RAM Module", "Модуль RAM 32 КБ",
+  ["Newer memory. Only fits ZIF128 and server boards."],
+  ["Более новая память. Подходит только для плат ZIF128 и серверных."])
+I("ram_64k", "simple", "EPIC", "64 KB RAM Module", "Модуль RAM 64 КБ",
+  ["Latest memory. Only fits server boards."],
+  ["Самая новая память. Подходит только для серверных плат."])
+I("cooler_zif48", "simple", "COMMON", "ZIF48 Cooler", "Кулер ZIF48",
+  ["Passive heatsink. Cools the ZIF48."],
+  ["Пассивный теплорассеиватель. Охлаждает ZIF48."])
+I("cooler_zif64", "simple", "UNCOMMON", "ZIF64 Cooler", "Кулер ZIF64",
+  ["Active cooler with a fan. Cools the ZIF64 and ZIF64 v2."],
+  ["Активный кулер с вентилятором. Охлаждает ZIF64 и ZIF64 v2."])
+I("cooler_zif128", "simple", "RARE", "ZIF128 Cooler", "Кулер ZIF128",
+  ["Active cooler with a fan. Cools the ZIF128 CPUs."],
+  ["Активный кулер с вентилятором. Охлаждает ЦП ZIF128."])
+I("server_cooler_flat", "simple", "RARE", "Flat Server Cooler", "Плоский серверный кулер",
+  ["Flat heatsink for server CPUs."],
+  ["Плоский теплорассеиватель для серверных ЦП."])
+I("os_installer_floppy_525", "floppy:525:64", "EPIC", "OS Installer Floppy 5.25\"", "Дискета установщика ОС 5,25\"",
+  ["Bootable installer. Installs the operating system onto a hard drive.", "Use in a computer with a hard drive installed."],
+  ["Загрузочный установщик. Устанавливает операционную систему на жёсткий диск.",
+   "Используйте в компьютере со жёстким диском."])
+I("os_installer_floppy_35", "floppy:35:128", "EPIC", "OS Installer Floppy 3.5\"", "Дискета установщика ОС 3,5\"",
+  ["Bootable installer. Installs the operating system onto a hard drive.", "Use in a computer with a hard drive installed."],
+  ["Загрузочный установщик. Устанавливает операционную систему на жёсткий диск.",
+   "Используйте в компьютере со жёстким диском."])
+

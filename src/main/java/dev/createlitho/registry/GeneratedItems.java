@@ -2,6 +2,8 @@
 package dev.createlitho.registry;
 
 import com.simibubi.create.content.processing.sequenced.SequencedAssemblyItem;
+import dev.createlitho.computer.storage.FloppyDiskItem;
+import dev.createlitho.computer.storage.HardDriveItem;
 import dev.createlitho.content.clean.Cleanliness;
 import dev.createlitho.content.clean.FilterItem;
 import dev.createlitho.content.item.PhotomaskItem;
@@ -178,8 +180,8 @@ public final class GeneratedItems {
     public static final DeferredItem<Item> INTEGRATED_DRIVE_BOARD = ModItems.described("integrated_drive_board", Rarity.UNCOMMON);
     public static final DeferredItem<SequencedAssemblyItem> INCOMPLETE_HARD_DRIVE_525 = ModItems.sequenced("incomplete_hard_drive_525");
     public static final DeferredItem<SequencedAssemblyItem> INCOMPLETE_HARD_DRIVE_35 = ModItems.sequenced("incomplete_hard_drive_35");
-    public static final DeferredItem<Item> HARD_DRIVE_525 = ModItems.described("hard_drive_525", Rarity.RARE);
-    public static final DeferredItem<Item> HARD_DRIVE_35 = ModItems.described("hard_drive_35", Rarity.EPIC);
+    public static final DeferredItem<HardDriveItem> HARD_DRIVE_525 = ModItems.add(ModItems.ITEMS.register("hard_drive_525", () -> new HardDriveItem(new Item.Properties().rarity(Rarity.RARE), 64)));
+    public static final DeferredItem<HardDriveItem> HARD_DRIVE_35 = ModItems.add(ModItems.ITEMS.register("hard_drive_35", () -> new HardDriveItem(new Item.Properties().rarity(Rarity.EPIC), 256)));
     public static final DeferredItem<Item> POLYMER_FILM = ModItems.simple("polymer_film", Rarity.COMMON);
     public static final DeferredItem<Item> MAGNETIC_FILM = ModItems.simple("magnetic_film", Rarity.COMMON);
     public static final DeferredItem<Item> FLOPPY_COOKIE = ModItems.described("floppy_cookie", Rarity.COMMON);
@@ -187,8 +189,8 @@ public final class GeneratedItems {
     public static final DeferredItem<Item> FLOPPY_SHELL = ModItems.simple("floppy_shell", Rarity.COMMON);
     public static final DeferredItem<SequencedAssemblyItem> INCOMPLETE_FLOPPY_DISK_525 = ModItems.sequenced("incomplete_floppy_disk_525");
     public static final DeferredItem<SequencedAssemblyItem> INCOMPLETE_FLOPPY_DISK_35 = ModItems.sequenced("incomplete_floppy_disk_35");
-    public static final DeferredItem<Item> FLOPPY_DISK_525 = ModItems.described("floppy_disk_525", Rarity.COMMON);
-    public static final DeferredItem<Item> FLOPPY_DISK_35 = ModItems.described("floppy_disk_35", Rarity.UNCOMMON);
+    public static final DeferredItem<FloppyDiskItem> FLOPPY_DISK_525 = ModItems.add(ModItems.ITEMS.register("floppy_disk_525", () -> new FloppyDiskItem(new Item.Properties().rarity(Rarity.COMMON), "525", 64)));
+    public static final DeferredItem<FloppyDiskItem> FLOPPY_DISK_35 = ModItems.add(ModItems.ITEMS.register("floppy_disk_35", () -> new FloppyDiskItem(new Item.Properties().rarity(Rarity.UNCOMMON), "35", 128)));
     public static final DeferredItem<Item> FLOPPY_DRIVE_525 = ModItems.described("floppy_drive_525", Rarity.UNCOMMON);
     public static final DeferredItem<Item> FLOPPY_DRIVE_35 = ModItems.described("floppy_drive_35", Rarity.UNCOMMON);
     public static final DeferredItem<Item> POLARIZER_FILM = ModItems.simple("polarizer_film", Rarity.COMMON);
@@ -205,6 +207,29 @@ public final class GeneratedItems {
     public static final DeferredItem<Item> COLOUR_LCD_CELL = ModItems.simple("colour_lcd_cell", Rarity.UNCOMMON);
     public static final DeferredItem<SequencedAssemblyItem> INCOMPLETE_COLOUR_LCD_PANEL = ModItems.sequenced("incomplete_colour_lcd_panel");
     public static final DeferredItem<Item> COLOUR_LCD_PANEL = ModItems.described("colour_lcd_panel", Rarity.EPIC);
+    public static final DeferredItem<Item> CPU_ZIF48_1 = ModItems.described("cpu_zif48_1", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> CPU_ZIF64_1 = ModItems.described("cpu_zif64_1", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> CPU_ZIF64_2 = ModItems.described("cpu_zif64_2", Rarity.RARE);
+    public static final DeferredItem<Item> CPU_ZIF128_2 = ModItems.described("cpu_zif128_2", Rarity.RARE);
+    public static final DeferredItem<Item> CPU_ZIF128_3 = ModItems.described("cpu_zif128_3", Rarity.EPIC);
+    public static final DeferredItem<Item> SERVER_CPU_SP6_2 = ModItems.described("server_cpu_sp6_2", Rarity.RARE);
+    public static final DeferredItem<Item> SERVER_CPU_SP8_3 = ModItems.described("server_cpu_sp8_3", Rarity.EPIC);
+    public static final DeferredItem<Item> MB_ZIF48 = ModItems.described("mb_zif48", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> MB_ZIF64 = ModItems.described("mb_zif64", Rarity.RARE);
+    public static final DeferredItem<Item> MB_ZIF128 = ModItems.described("mb_zif128", Rarity.EPIC);
+    public static final DeferredItem<Item> SERVER_MB_SP6 = ModItems.described("server_mb_sp6", Rarity.EPIC);
+    public static final DeferredItem<Item> SERVER_MB_SP8 = ModItems.described("server_mb_sp8", Rarity.EPIC);
+    public static final DeferredItem<Item> RAM_4K = ModItems.described("ram_4k", Rarity.COMMON);
+    public static final DeferredItem<Item> RAM_8K = ModItems.described("ram_8k", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> RAM_16K = ModItems.described("ram_16k", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> RAM_32K = ModItems.described("ram_32k", Rarity.RARE);
+    public static final DeferredItem<Item> RAM_64K = ModItems.described("ram_64k", Rarity.EPIC);
+    public static final DeferredItem<Item> COOLER_ZIF48 = ModItems.described("cooler_zif48", Rarity.COMMON);
+    public static final DeferredItem<Item> COOLER_ZIF64 = ModItems.described("cooler_zif64", Rarity.UNCOMMON);
+    public static final DeferredItem<Item> COOLER_ZIF128 = ModItems.described("cooler_zif128", Rarity.RARE);
+    public static final DeferredItem<Item> SERVER_COOLER_FLAT = ModItems.described("server_cooler_flat", Rarity.RARE);
+    public static final DeferredItem<FloppyDiskItem> OS_INSTALLER_FLOPPY_525 = ModItems.add(ModItems.ITEMS.register("os_installer_floppy_525", () -> new FloppyDiskItem(new Item.Properties().rarity(Rarity.EPIC), "525", 64)));
+    public static final DeferredItem<FloppyDiskItem> OS_INSTALLER_FLOPPY_35 = ModItems.add(ModItems.ITEMS.register("os_installer_floppy_35", () -> new FloppyDiskItem(new Item.Properties().rarity(Rarity.EPIC), "35", 128)));
 
     /** Forces class initialisation (registration order = creative tab order). */
     static void init() {}

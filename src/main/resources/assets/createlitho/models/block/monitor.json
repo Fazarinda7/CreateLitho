@@ -1,0 +1,147 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "createlitho:block/monitor_screen",
+    "screen": "createlitho:block/monitor_screen",
+    "bezel": "minecraft:block/dark_stone"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bezel"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bezel"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bezel"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bezel"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bezel"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bezel"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        0.2
+      ],
+      "to": [
+        14,
+        14,
+        0.8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#screen"
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#screen"
+        },
+        "east": {
+          "uv": [
+            15.2,
+            2,
+            15.8,
+            14
+          ],
+          "texture": "#screen"
+        },
+        "west": {
+          "uv": [
+            0.2,
+            2,
+            0.8,
+            14
+          ],
+          "texture": "#screen"
+        },
+        "up": {
+          "uv": [
+            2,
+            0.2,
+            14,
+            0.8
+          ],
+          "texture": "#screen"
+        },
+        "down": {
+          "uv": [
+            2,
+            0.2,
+            14,
+            0.8
+          ],
+          "texture": "#screen"
+        }
+      }
+    }
+  ]
+}

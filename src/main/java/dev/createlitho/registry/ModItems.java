@@ -33,6 +33,17 @@ public final class ModItems {
     public static final DeferredItem<DescribedBlockItem> FILTER_SCREEN = block(ModBlocks.FILTER_SCREEN, Rarity.COMMON);
     public static final DeferredItem<DescribedBlockItem> SOLDERING_STATION = block(ModBlocks.SOLDERING_STATION, Rarity.COMMON);
 
+    // ---------------------------------------------------------------- computers
+    public static final DeferredItem<DescribedBlockItem> COMPUTER_CASE = block(ModBlocks.COMPUTER_CASE, Rarity.UNCOMMON);
+    public static final DeferredItem<DescribedBlockItem> MONITOR = block(ModBlocks.MONITOR, Rarity.UNCOMMON);
+    public static final DeferredItem<DescribedBlockItem> KEYBOARD = block(ModBlocks.KEYBOARD, Rarity.UNCOMMON);
+    public static final DeferredItem<DescribedBlockItem> MOUSE = block(ModBlocks.MOUSE, Rarity.UNCOMMON);
+    public static final DeferredItem<DescribedBlockItem> POWER_SUPPLY = block(ModBlocks.POWER_SUPPLY, Rarity.UNCOMMON);
+    public static final DeferredItem<DescribedBlockItem> SERVER_POWER_SUPPLY = block(ModBlocks.SERVER_POWER_SUPPLY, Rarity.EPIC);
+    public static final DeferredItem<DescribedBlockItem> POWER_CABLE = block(ModBlocks.POWER_CABLE, Rarity.COMMON);
+    public static final DeferredItem<DescribedBlockItem> VIDEO_CABLE = block(ModBlocks.VIDEO_CABLE, Rarity.COMMON);
+    public static final DeferredItem<DescribedBlockItem> LITHLNK_CABLE = block(ModBlocks.LITHLNK_CABLE, Rarity.COMMON);
+
     // ---------------------------------------------------------------- equipment
     public static final DeferredItem<SolderingIronItem> SOLDERING_IRON = add(ITEMS.register("soldering_iron",
             () -> new SolderingIronItem(new Item.Properties().durability(256))));

@@ -2,7 +2,9 @@
 """Translations for Create: Lithography. Keys must be identical in EN and RU (checked by gen_data.py)."""
 M = "createlitho"
 BLOCKS = ("crystal_grower", "contact_aligner", "duv_stepper", "euv_scanner", "sputter_chamber", "fan_filter_unit",
-          "filter_screen", "soldering_station", "sulfuric_acid", "photoresist", "magnetic_slurry", "liquid_crystal")
+          "filter_screen", "soldering_station", "sulfuric_acid", "photoresist", "magnetic_slurry", "liquid_crystal",
+          "computer_case", "monitor", "keyboard", "mouse", "power_supply", "server_power_supply",
+          "power_cable", "video_cable", "lithlink_cable")
 
 
 def build(names, tooltips, misc):
@@ -53,6 +55,9 @@ EN_NAMES = {
     "incomplete_blue_pcb": "Incomplete Multilayer PCB", "bare_blue_pcb": "Bare Blue Multilayer PCB",
     "incomplete_green_circuit_board": "Incomplete Green Circuit Board", "green_circuit_board": "Green Circuit Board",
     "incomplete_blue_circuit_board": "Incomplete Blue Circuit Board", "blue_circuit_board": "Blue Circuit Board",
+    "computer_case": "Computer Case", "monitor": "Monitor", "keyboard": "Keyboard", "mouse": "Mouse",
+    "power_supply": "Power Supply", "server_power_supply": "Server Power Supply",
+    "power_cable": "Power Cable", "video_cable": "Video Cable", "lithlink_cable": "LithLink Cable",
 }
 EN_TIPS = {
     "crystal_grower": ["Czochralski puller: melts the charge in a crucible and slowly pulls a monocrystal from a seed.",
@@ -108,6 +113,18 @@ EN_MISC = {
     f"jei.{M}.mask": "mask", f"jei.{M}.mask_not_consumed": "Loses durability, not consumed",
     f"jei.{M}.heat": "Heat: %s", f"jei.{M}.time": "Work: %s",
     f"jei.{M}.resolution": "Resolution: %s",
+    f"gui.{M}.computer.powered_on": "Powered on", f"gui.{M}.computer.powered_off": "Powered off",
+    f"gui.{M}.computer.draw": "Draw: %s / %s W",
+    f"gui.{M}.computer.panel": "Panel", f"gui.{M}.computer.floppy": "Floppy", f"gui.{M}.computer.install": "Install OS",
+    f"gui.{M}.keyboard.title": "Keyboard", f"gui.{M}.keyboard.field": "Text to send",
+    f"gui.{M}.keyboard.send": "Send",
+    f"gui.{M}.mouse.title": "Mouse",
+    f"goggles.{M}.computer.motherboard": "Motherboard: %s", f"goggles.{M}.computer.cpu": "CPU: %s (compute %s)",
+    f"goggles.{M}.computer.ram": "RAM: %s KB", f"goggles.{M}.computer.storage": "Storage: %s KB",
+    f"goggles.{M}.computer.power": "Power: %s / %s W (%s)",
+    f"goggles.{M}.computer.running": "Running: %s", f"goggles.{M}.computer.overheat": "Overheating!",
+    f"tooltip.{M}.floppy.empty": "Empty - store a program on it",
+    f"tooltip.{M}.floppy.program": "Program: %s (%s)", f"tooltip.{M}.floppy.size": "Size: %s bytes, %s KB RAM",
 }
 
 # ------------------------------------------------------------------------------------------------ Russian
@@ -148,6 +165,9 @@ RU_NAMES = {
     "incomplete_blue_pcb": "Незавершённая многослойная плата", "bare_blue_pcb": "Синяя многослойная плата",
     "incomplete_green_circuit_board": "Незавершённая зелёная схема", "green_circuit_board": "Зелёная плата с DIP-процессором",
     "incomplete_blue_circuit_board": "Незавершённая синяя схема", "blue_circuit_board": "Синяя плата с микропроцессором",
+    "computer_case": "Компьютерный корпус", "monitor": "Монитор", "keyboard": "Клавиатура", "mouse": "Мышь",
+    "power_supply": "Блок питания", "server_power_supply": "Серверный блок питания",
+    "power_cable": "Кабель питания", "video_cable": "Видеокабель", "lithlink_cable": "LithLink-кабель",
 }
 RU_TIPS = {
     "crystal_grower": ["Метод Чохральского: шихта плавится в тигле, монокристалл медленно вытягивается с затравки.",
@@ -203,6 +223,18 @@ RU_MISC = {
     f"jei.{M}.mask": "маска", f"jei.{M}.mask_not_consumed": "Теряет прочность, не расходуется",
     f"jei.{M}.heat": "Нагрев: %s", f"jei.{M}.time": "Работа: %s",
     f"jei.{M}.resolution": "Разрешение: %s",
+    f"gui.{M}.computer.powered_on": "Подключено", f"gui.{M}.computer.powered_off": "Не подключено",
+    f"gui.{M}.computer.draw": "Расход: %s / %s Вт",
+    f"gui.{M}.computer.panel": "Панель", f"gui.{M}.computer.floppy": "Дискета", f"gui.{M}.computer.install": "Установить ОС",
+    f"gui.{M}.keyboard.title": "Клавиатура", f"gui.{M}.keyboard.field": "Текст для отправки",
+    f"gui.{M}.keyboard.send": "Отправить",
+    f"gui.{M}.mouse.title": "Мышь",
+    f"goggles.{M}.computer.motherboard": "Плата: %s", f"goggles.{M}.computer.cpu": "ЦП: %s (вычислительная мощность %s)",
+    f"goggles.{M}.computer.ram": "RAM: %s КБ", f"goggles.{M}.computer.storage": "Накопитель: %s КБ",
+    f"goggles.{M}.computer.power": "Энергия: %s / %s Вт (%s)",
+    f"goggles.{M}.computer.running": "Запущено: %s", f"goggles.{M}.computer.overheat": "Перегрев!",
+    f"tooltip.{M}.floppy.empty": "Пусто - запишите на неё программу",
+    f"tooltip.{M}.floppy.program": "Программа: %s (%s)", f"tooltip.{M}.floppy.size": "Размер: %s байт, %s КБ RAM",
 }
 
 from v2_lang import extend  # noqa: E402

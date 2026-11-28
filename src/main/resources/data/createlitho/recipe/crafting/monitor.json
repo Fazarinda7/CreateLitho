@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "create:iron_sheet"
+    },
+    "S": {
+      "item": "createlitho:mono_lcd_panel"
+    },
+    "M": {
+      "item": "createlitho:backlight_panel"
+    }
+  },
+  "pattern": [
+    "BSB",
+    "BMB",
+    "BSB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:monitor"
+  }
+}
