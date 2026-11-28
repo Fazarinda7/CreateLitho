@@ -277,8 +277,8 @@ public final class Lua {
         class Bool implements Expr { final boolean v; Bool(boolean v){this.v=v;} }
         class Nil implements Expr {}
         class Var implements Expr { final String name; Var(String n){name=n;} }
-        class Unary implements Expr { final String op; final Expr e; Unary(String o, Expr e){op=o;e=e;} }
-        class Binary implements Expr { final String op; final Expr l, r; Binary(String o, Expr l, Expr r){op=o;l=l;r=r;} }
+        class Unary implements Expr { final String op; final Expr e; Unary(String o, Expr e){this.op=o;this.e=e;} }
+        class Binary implements Expr { final String op; final Expr l, r; Binary(String o, Expr l, Expr r){this.op=o;this.l=l;this.r=r;} }
         class Call implements Expr { final Expr func; final List<Expr> args; Call(Expr f, List<Expr> a){func=f;args=a;} }
     }
 }
