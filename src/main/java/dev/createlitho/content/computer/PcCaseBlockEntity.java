@@ -185,7 +185,7 @@ public class PcCaseBlockEntity extends BlockEntity implements MenuProvider {
         if (runnable && vm.state() == VirtualMachine.State.IDLE) {
             boolean ok = vm.load(bootProgram, s, s.ramKb, fb, input, blockDevice(s), null);
             if (ok && level != null)
-                level.playSound(null, worldPosition, SoundEvents.NOTE_BLOCK_BIT, SoundSource.BLOCKS, 0.4f, 1.2f);
+                level.playSound(null, worldPosition, SoundEvents.NOTE_BLOCK_BIT.value(), SoundSource.BLOCKS, 0.4f, 1.2f);
         }
         if (vm.state() == VirtualMachine.State.RUNNING) {
             int budget = Math.max(1, Math.min(400, s.computeUnits * 4));
