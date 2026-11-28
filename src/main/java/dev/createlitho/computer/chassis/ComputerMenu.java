@@ -1,4 +1,4 @@
-package dev.createlitho.computer.case;
+package dev.createlitho.computer.chassis;
 
 import dev.createlitho.registry.ModMenus;
 import net.minecraft.network.chat.Component;
@@ -10,7 +10,7 @@ import net.minecraft.world.item.ItemStack;
 import net.neoforged.neoforge.items.ItemStackHandler;
 import net.neoforged.neoforge.items.wrapper.PlayerInventoryWrapper;
 
-import static dev.createlitho.computer.case.ComputerCaseBlockEntity.SIZE;
+import static dev.createlitho.computer.chassis.ComputerCaseBlockEntity.SIZE;
 
 /** Container for the computer case GUI: component compartments plus the player inventory. */
 public class ComputerMenu extends AbstractContainerMenu {

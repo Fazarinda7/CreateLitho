@@ -1,7 +1,7 @@
 package dev.createlitho.registry;
 
 import dev.createlitho.CreateLitho;
-import dev.createlitho.computer.case.ComputerCaseBlock;
+import dev.createlitho.computer.chassis.ComputerCaseBlock;
 import dev.createlitho.computer.cable.CableBlock;
 import dev.createlitho.computer.cable.CableType;
 import dev.createlitho.computer.monitor.MonitorBlock;

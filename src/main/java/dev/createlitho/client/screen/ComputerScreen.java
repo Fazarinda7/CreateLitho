@@ -1,6 +1,6 @@
 package dev.createlitho.client.screen;
 
-import dev.createlitho.computer.case.ComputerMenu;
+import dev.createlitho.computer.chassis.ComputerMenu;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.gui.components.Button;

@@ -1,7 +1,7 @@
 package dev.createlitho.registry;
 
 import dev.createlitho.CreateLitho;
-import dev.createlitho.computer.case.ComputerMenu;
+import dev.createlitho.computer.chassis.ComputerMenu;
 import dev.createlitho.computer.peripheral.KeyboardMenu;
 import dev.createlitho.computer.peripheral.MouseMenu;
 import dev.createlitho.content.solder.SolderingStationMenu;

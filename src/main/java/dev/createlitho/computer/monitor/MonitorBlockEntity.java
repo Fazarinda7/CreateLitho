@@ -1,6 +1,6 @@
 package dev.createlitho.computer.monitor;
 
-import dev.createlitho.computer.case.ComputerCaseBlockEntity;
+import dev.createlitho.computer.chassis.ComputerCaseBlockEntity;
 import dev.createlitho.computer.cable.CableBlockEntity;
 import dev.createlitho.computer.cable.CableType;
 import dev.createlitho.registry.ModBlockEntities;

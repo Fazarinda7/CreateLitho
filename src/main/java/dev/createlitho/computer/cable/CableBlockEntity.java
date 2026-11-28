@@ -1,6 +1,6 @@
 package dev.createlitho.computer.cable;
 
-import dev.createlitho.computer.case.ComputerCaseBlockEntity;
+import dev.createlitho.computer.chassis.ComputerCaseBlockEntity;
 import dev.createlitho.computer.monitor.MonitorBlockEntity;
 import dev.createlitho.computer.peripheral.KeyboardBlockEntity;
 import dev.createlitho.computer.peripheral.MouseBlockEntity;

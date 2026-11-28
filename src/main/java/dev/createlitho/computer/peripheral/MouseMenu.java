@@ -16,16 +16,15 @@ public class MouseMenu extends AbstractContainerMenu {
     public MouseMenu(int id, Inventory inv, MouseBlockEntity mouse) {
         super(ModMenus.MOUSE.get(), id, inv, mouse);
         this.mouse = mouse;
-    }
-
-    public int containerId() {
-        return containerId;
-    }
         for (int r = 0; r < 3; r++)
             for (int c = 0; c < 9; c++)
                 addSlot(new Slot(inv, r * 9 + c, 8 + c * 18, 84 + r * 18));
         for (int c = 0; c < 9; c++)
             addSlot(new Slot(inv, 27 + c, 8 + c * 18, 84 + 58));
+    }
+
+    public int containerId() {
+        return containerId;
     }
 
     public void move(int dx, int dy) {

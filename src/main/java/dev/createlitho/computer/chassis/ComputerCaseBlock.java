@@ -1,4 +1,4 @@
-package dev.createlitho.computer.case;
+package dev.createlitho.computer.chassis;
 
 import com.simibubi.create.foundation.block.IBE;
 import dev.createlitho.registry.ModBlockEntities;
@@ -86,7 +86,7 @@ public class ComputerCaseBlock extends Block implements IBE<ComputerCaseBlockEnt
                 return ItemInteractionResult.SUCCESS;
             int color = dyeColorIndex(dyeItem);
             level.setBlock(pos, state.setValue(COLOR, color), 3);
-            level.playSound(null, pos, net.minecraft.sounds.SoundEvents.DYE_APPLY,
+            level.playSound(null, pos, net.minecraft.sounds.SoundEvents.ITEM_FRAME_ADD_ITEM,
                     net.minecraft.sounds.SoundSource.BLOCKS, 0.6f, 1.0f);
             return ItemInteractionResult.sidedSuccess(level.isClientSide);
         }

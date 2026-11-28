@@ -1,4 +1,4 @@
-package dev.createlitho.computer.case;
+package dev.createlitho.computer.chassis;
 
 import dev.createlitho.computer.ComputerPrograms;
 import dev.createlitho.computer.cable.CableBlockEntity;

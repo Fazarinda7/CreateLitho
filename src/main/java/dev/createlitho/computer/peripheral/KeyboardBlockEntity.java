@@ -38,7 +38,7 @@ public class KeyboardBlockEntity extends BlockEntity implements MenuProvider {
             BlockEntity be = level.getBlockEntity(worldPosition.relative(dir));
             if (be instanceof dev.createlitho.computer.cable.CableBlockEntity cable
                     && cable.cableType() == dev.createlitho.computer.cable.CableType.LITHLNK
-                    && cable.farDevice(dir) instanceof dev.createlitho.computer.case.ComputerCaseBlockEntity) {
+                    && cable.farDevice(dir) instanceof dev.createlitho.computer.chassis.ComputerCaseBlockEntity) {
                 connected = true;
                 break;
             }
