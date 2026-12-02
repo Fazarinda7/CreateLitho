@@ -4,3 +4,6 @@ run/
 out/
 *.iml
 .idea/
+.venv/
+__pycache__/
+*.pyc

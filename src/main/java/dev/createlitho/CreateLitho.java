@@ -32,6 +32,7 @@ public class CreateLitho {
         ModArmorMaterials.MATERIALS.register(modBus);
         ModFanTypes.TYPES.register(modBus);
         modBus.addListener(dev.createlitho.network.SolderPayload::register);
+        modBus.addListener(dev.createlitho.network.ComputerInputPayload::register);
 
         modBus.addListener(this::commonSetup);
         modBus.addListener(this::registerCapabilities);

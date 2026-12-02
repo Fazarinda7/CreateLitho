@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": {
+      "item": "createlitho:copper_wire"
+    }
+  },
+  "pattern": [
+    "W"
+  ],
+  "result": {
+    "count": 4,
+    "id": "createlitho:video_cable"
+  }
+}

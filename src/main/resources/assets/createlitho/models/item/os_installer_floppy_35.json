@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "createlitho:item/os_installer_floppy_35"
+  }
+}

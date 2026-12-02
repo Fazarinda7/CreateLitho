@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "createlitho:microprocessor_die"
+    },
+    "C": {
+      "item": "createlitho:gold_bonding_wire"
+    }
+  },
+  "pattern": [
+    "DDDDD",
+    "DCDCD",
+    "DDDDD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:server_cpu_sp6_2"
+  }
+}

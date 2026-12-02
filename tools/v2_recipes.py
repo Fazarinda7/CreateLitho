@@ -312,6 +312,66 @@ soldering("colour_lcd_panel", "colour_lcd_cell",
            "capacitor"], 3, 20, line_scrap=25.0)
 
 
+# ---------------------------------------------------------------- computer hardware
+# CPUs: a microprocessor die on a carrier, scaled by generation.
+shaped("cpu_zif48_1", ["DDD", "DCD", "DDD"], {"D": "microprocessor_die", "C": "copper_wire"}, "cpu_zif48_1")
+shaped("cpu_zif64_1", ["DDDD", "DCDC", "DDDD"], {"D": "microprocessor_die", "C": "copper_wire"}, "cpu_zif64_1")
+shaped("cpu_zif64_2", ["DDDDD", "DCDCD", "DDDDD"], {"D": "microprocessor_die", "C": "gold_bonding_wire"}, "cpu_zif64_2")
+shaped("cpu_zif128_2", ["DDDDDD", "DCDCD", "DDDDDD"],
+       {"D": "microprocessor_die", "C": "gold_bonding_wire"}, "cpu_zif128_2")
+shaped("cpu_zif128_3", ["DDDDDD", "DCDCDC", "DDDDDD"],
+       {"D": "microprocessor_die", "C": "gold_bonding_wire"}, "cpu_zif128_3")
+shaped("server_cpu_sp6_2", ["DDDDD", "DCDCD", "DDDDD"],
+       {"D": "microprocessor_die", "C": "gold_bonding_wire"}, "server_cpu_sp6_2")
+shaped("server_cpu_sp8_3", ["DDDDDD", "DCDCDC", "DDDDDD"],
+       {"D": "microprocessor_die", "C": "gold_bonding_wire"}, "server_cpu_sp8_3")
+
+# Motherboards: a bare PCB with a socket and supporting chips.
+shaped("mb_zif48", ["PBP", "BDB", "PBP"],
+       {"P": "processor_substrate", "B": "bare_green_pcb", "D": "logic_chip"}, "mb_zif48")
+shaped("mb_zif64", ["PBPBP", "BDBDB", "PBPBP"],
+       {"P": "processor_substrate", "B": "bare_green_pcb", "D": "logic_chip"}, "mb_zif64")
+shaped("mb_zif128", ["PBPBPB", "BDBDBDB", "PBPBPB"],
+       {"P": "processor_substrate", "B": "bare_blue_pcb", "D": "logic_chip"}, "mb_zif128")
+shaped("server_mb_sp6", ["PBPBP", "BDBDB", "PBPBP"],
+       {"P": "processor_substrate", "B": "blue_circuit_board", "D": "logic_chip"}, "server_mb_sp6")
+shaped("server_mb_sp8", ["PBPBPB", "BDBDBDB", "PBPBPB"],
+       {"P": "processor_substrate", "B": "blue_circuit_board", "D": "logic_chip"}, "server_mb_sp8")
+
+# RAM: memory sticks repackaged with a controller chip.
+shaped("ram_4k", ["M", "C"], {"M": "simm_30pin_module", "C": "logic_chip"}, "ram_4k")
+shaped("ram_8k", ["MM", "CC"], {"M": "simm_72pin_module", "C": "logic_chip"}, "ram_8k")
+shaped("ram_16k", ["M", "C"], {"M": "dimm_module", "C": "logic_chip"}, "ram_16k")
+shaped("ram_32k", ["M", "C"], {"M": "ddr_module", "C": "logic_chip"}, "ram_32k")
+shaped("ram_64k", ["M", "C", "C"], {"M": "ddr_module", "C": "microprocessor_die"}, "ram_64k")
+
+# Coolers: heatsink + (for active ones) a propeller.
+shaped("cooler_zif48", ["H"], {"H": "heatsink"}, "cooler_zif48")
+shaped("cooler_zif64", ["PH", "HP"], {"P": "create:propeller", "H": "heatsink"}, "cooler_zif64")
+shaped("cooler_zif128", ["PHH", "HHP", "PHH"], {"P": "create:propeller", "H": "heatsink"}, "cooler_zif128")
+shaped("server_cooler_flat", ["HH", "HH"], {"H": "heatsink"}, "server_cooler_flat")
+
+# OS installer floppies: a floppy preloaded with the operating system.
+shaped("os_installer_floppy_525", ["F"], {"F": "floppy_disk_525"}, "os_installer_floppy_525")
+shaped("os_installer_floppy_35", ["F"], {"F": "floppy_disk_35"}, "os_installer_floppy_35")
+
+# ---------------------------------------------------------------- computer blocks
+shaped("computer_case", ["MSM", "MPM", "MSM"],
+       {"M": "create:iron_sheet", "S": "green_circuit_board", "P": "processor_substrate"}, "computer_case")
+shaped("monitor", ["BSB", "BMB", "BSB"],
+       {"B": "create:iron_sheet", "S": "mono_lcd_panel", "M": "backlight_panel"}, "monitor")
+shaped("keyboard", ["PPP", "PCP", "PPP"],
+       {"P": "create:iron_sheet", "C": "logic_chip"}, "keyboard")
+shaped("mouse", ["PPP", "PCP", "PPP"],
+       {"P": "create:iron_sheet", "C": "logic_chip"}, "mouse")
+shaped("power_supply", ["CCC", "CBC", "CCC"],
+       {"C": "create:copper_sheet", "B": "create:andesite_alloy"}, "power_supply")
+shaped("server_power_supply", ["CCC", "CBC", "CCC", "CBC", "CCC"],
+       {"C": "create:copper_sheet", "B": "create:andesite_alloy"}, "server_power_supply")
+shaped("power_cable", ["W"], {"W": "copper_wire"}, "power_cable", 4)
+shaped("video_cable", ["W"], {"W": "copper_wire"}, "video_cable", 4)
+shaped("lithlink_cable", ["W"], {"W": "gold_bonding_wire"}, "lithlink_cable", 4)
+
 # ---------------------------------------------------------------- sanity: no two sequenced recipes start identically
 def _first_key(r):
     s0 = r["sequence"][0]

@@ -1011,6 +1011,99 @@ save(magnifier(), BLOCK, "magnifier")
 save(solder_pcb(), BLOCK, "solder_pcb")
 
 
+# ============================================================================ computer blocks
+def case_side(tint=(150, 150, 160)):
+    c = metal(tint, 29, noise=0.04)
+    for y in range(2, 14, 2):
+        hline(c, 2, 14, y, rgba(shade(tint, 0.8)))
+    c.rect(4, 5, 6, 10, rgba((40, 42, 50)))            # drive bays
+    c.rect(8, 5, 11, 7, rgba((45, 45, 52)))            # motherboard area
+    c.outline(factor=0.6)
+    return c
+
+
+def case_top():
+    c = metal((120, 122, 130), 30, noise=0.03)
+    c.rect(3, 3, 13, 12, rgba((60, 62, 70)))           # open top panel
+    c.outline(factor=0.6)
+    return c
+
+
+save(case_side(), BLOCK, "computer_case_side")
+save(case_top(), BLOCK, "computer_case_top")
+
+
+def monitor_screen():
+    c = Canvas()
+    c.rect(1, 1, 15, 15, (30, 32, 40, 255))             # bezel
+    c.rect(2, 2, 14, 14, (10, 12, 18, 255))             # screen
+    for y in range(3, 13):
+        for x in range(3, 13):
+            if (x + y) % 3 == 0:
+                c.set(x, y, (60, 80, 60, 255))
+    c.outline(factor=0.6)
+    return c
+
+
+save(monitor_screen(), BLOCK, "monitor_screen")
+
+
+def psu_block(base=(90, 92, 100)):
+    c = metal(base, 31, noise=0.05)
+    c.rect(2, 4, 14, 12, rgba((50, 50, 58)))            # fan grille
+    for y in range(5, 13):
+        for x in range(3, 14):
+            if (x + y) % 2 == 0:
+                c.set(x, y, rgba(shade(base, 0.7)))
+    c.rect(2, 2, 5, 3, rgba((200, 60, 40)))             # power LED
+    c.outline(factor=0.6)
+    return c
+
+
+save(psu_block(), BLOCK, "power_supply_side")
+save(psu_block((120, 80, 140)), BLOCK, "server_power_supply_side")
+
+
+def keyboard_block():
+    c = Canvas()
+    c.rect(1, 1, 15, 14, (55, 57, 66, 255))
+    for y in range(3, 13, 2):
+        for x in range(2, 15, 2):
+            c.set(x, y, rgba((90, 92, 100)))
+            c.set(x + 1, y, rgba((120, 122, 130)))
+    c.outline(factor=0.6)
+    return c
+
+
+save(keyboard_block(), BLOCK, "keyboard_top")
+
+
+def mouse_block():
+    c = Canvas()
+    c.rect(2, 6, 14, 11, rgba((55, 57, 66)))
+    c.rect(4, 4, 12, 8, rgba((80, 82, 90)))
+    c.set(8, 5, rgba((150, 152, 160)))
+    c.outline(factor=0.6)
+    return c
+
+
+save(mouse_block(), BLOCK, "mouse_top")
+
+
+def cable_tex(base):
+    c = Canvas()
+    c.rect(6, 6, 10, 10, rgba(base))
+    for (x, y) in ((6, 6), (10, 10)):
+        c.set(x, y, rgba(shade(base, 0.7)))
+    c.outline(color=rgba(shade(base, 0.6)), factor=0.5)
+    return c
+
+
+save(cable_tex((210, 160, 40)), BLOCK, "power_cable")
+save(cable_tex((70, 180, 200)), BLOCK, "video_cable")
+save(cable_tex((90, 180, 90)), BLOCK, "lithlink_cable")
+
+
 # ============================================================================ soldering station GUI (256x256)
 def gui():
     im = Image.new("RGBA", (256, 256), (0, 0, 0, 0))
@@ -1073,4 +1166,64 @@ def gui():
 
 
 gui()
+
+# ============================================================================ computer hardware
+def cpu_pkg(kind):
+    if kind == "dip":
+        return dip(4, 11, 5, 10, mark=(110, 110, 120))
+    if kind == "qfp":
+        return qfp()
+    return gpu_pkg()
+
+
+# CPUs: same package family, slightly different labels via the die colour
+for cid, art in {
+    "cpu_zif48_1": cpu_pkg("dip"),
+    "cpu_zif64_1": cpu_pkg("qfp"),
+    "cpu_zif64_2": cpu_pkg("qfp"),
+    "cpu_zif128_2": cpu_pkg("gpu_pkg"),
+    "cpu_zif128_3": cpu_pkg("gpu_pkg"),
+    "server_cpu_sp6_2": cpu_pkg("gpu_pkg"),
+    "server_cpu_sp8_3": cpu_pkg("gpu_pkg"),
+}.items():
+    save(art, ITEM, cid)
+
+
+def mb(socket_col, chips):
+    c = strip_board(GREEN, 3, 12, notch=8)
+    c.rect(4, 3, 11, 6, rgba(socket_col))           # CPU socket
+    for i, (x, y) in enumerate(chips):
+        c.rect(x, y, x + 2, y + 2, MOLD)
+        c.set(x, y, (70, 70, 78, 255))
+    c.rect(12, 2, 13, 13, rgba(TRACE_G))
+    c.outline(factor=0.55)
+    return c
+
+
+save(mb((150, 150, 160), [(2, 8), (6, 8), (2, 11)]), ITEM, "mb_zif48")
+save(mb((150, 150, 160), [(2, 7), (6, 7), (10, 7), (2, 11), (6, 11), (10, 11)]), ITEM, "mb_zif64")
+save(mb((150, 150, 160), [(2, 5), (6, 5), (10, 5), (2, 8), (6, 8), (10, 8), (2, 11), (6, 11), (10, 11)]), ITEM, "mb_zif128")
+save(mb((90, 90, 110), [(2, 5), (6, 5), (10, 5), (2, 8), (6, 8), (10, 8), (2, 11)]), ITEM, "server_mb_sp6")
+save(mb((90, 90, 110), [(2, 4), (6, 4), (10, 4), (2, 7), (6, 7), (10, 7), (2, 10), (6, 10), (10, 10)]), ITEM, "server_mb_sp8")
+
+# RAM modules
+for cid, kw in {
+    "ram_4k": dict(base=GREEN, y0=5, y1=10, kind="soj", count=2),
+    "ram_8k": dict(base=GREEN, y0=4, y1=11, kind="soj", count=4),
+    "ram_16k": dict(base=GREEN_D, y0=4, y1=11, kind="tsop", count=4, notch=8),
+    "ram_32k": dict(base=(35, 95, 55), y0=4, y1=11, kind="stacked", count=4, notch=6),
+    "ram_64k": dict(base=(35, 95, 55), y0=4, y1=11, kind="bga", count=4, notch=9),
+}.items():
+    save(stick(**kw), ITEM, cid)
+
+# Coolers
+save(heatsink((200, 205, 215)), ITEM, "cooler_zif48")
+save(graphics_cooler(), ITEM, "cooler_zif64")
+save(graphics_cooler(), ITEM, "cooler_zif128")
+save(heatsink((120, 124, 134)), ITEM, "server_cooler_flat")
+
+# OS installer floppies (same media, a distinct installer label)
+save(floppy_525(), ITEM, "os_installer_floppy_525")
+save(floppy_35(), ITEM, "os_installer_floppy_35")
+
 print("v2 textures done")

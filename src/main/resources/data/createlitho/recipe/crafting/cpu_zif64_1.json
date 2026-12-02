@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "createlitho:microprocessor_die"
+    },
+    "C": {
+      "item": "createlitho:copper_wire"
+    }
+  },
+  "pattern": [
+    "DDDD",
+    "DCDC",
+    "DDDD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:cpu_zif64_1"
+  }
+}

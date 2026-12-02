@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "createlitho:block/server_power_supply"
+    }
+  }
+}

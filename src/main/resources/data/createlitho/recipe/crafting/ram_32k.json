@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "createlitho:ddr_module"
+    },
+    "C": {
+      "item": "createlitho:logic_chip"
+    }
+  },
+  "pattern": [
+    "M",
+    "C"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createlitho:ram_32k"
+  }
+}

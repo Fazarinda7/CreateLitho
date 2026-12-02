@@ -6,6 +6,15 @@
     "createlitho:euv_scanner",
     "createlitho:sputter_chamber",
     "createlitho:fan_filter_unit",
-    "createlitho:filter_screen"
+    "createlitho:filter_screen",
+    "createlitho:computer_case",
+    "createlitho:monitor",
+    "createlitho:keyboard",
+    "createlitho:mouse",
+    "createlitho:power_supply",
+    "createlitho:server_power_supply",
+    "createlitho:power_cable",
+    "createlitho:video_cable",
+    "createlitho:lithlink_cable"
   ]
 }

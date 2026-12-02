@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "createlitho:item/server_cpu_sp6_2"
+  }
+}
