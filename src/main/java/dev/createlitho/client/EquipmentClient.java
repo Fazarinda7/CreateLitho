@@ -43,6 +43,7 @@ public final class EquipmentClient {
     @SubscribeEvent
     public static void screens(RegisterMenuScreensEvent event) {
         event.register(ModMenus.SOLDERING_STATION.get(), SolderingStationScreen::new);
+        event.register(ModMenus.PC_CASE.get(), dev.createlitho.content.computer.client.PcCaseScreen::new);
     }
 
     @SubscribeEvent

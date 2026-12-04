@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "createlitho:block/pc_case"
+    },
+    "facing=south": {
+      "model": "createlitho:block/pc_case",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "createlitho:block/pc_case",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "createlitho:block/pc_case",
+      "y": 90
+    }
+  }
+}

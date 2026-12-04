@@ -4,6 +4,7 @@ import dev.createlitho.CreateLitho;
 import dev.createlitho.content.clean.FanFilterUnitBlock;
 import dev.createlitho.content.clean.FilterScreenBlock;
 import dev.createlitho.content.grower.CrystalGrowerBlock;
+import dev.createlitho.content.computer.PcCaseBlock;
 import dev.createlitho.content.litho.LithoTier;
 import dev.createlitho.content.litho.PhotolithographBlock;
 import dev.createlitho.content.solder.SolderingStationBlock;
@@ -42,6 +43,9 @@ public final class ModBlocks {
     public static final DeferredBlock<SolderingStationBlock> SOLDERING_STATION = BLOCKS.register("soldering_station",
             () -> new SolderingStationBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(2.0f)
                     .sound(SoundType.WOOD).noOcclusion()));
+    public static final DeferredBlock<PcCaseBlock> PC_CASE = BLOCKS.register("pc_case",
+            () -> new PcCaseBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_GRAY).strength(2.5f, 5.0f)
+                    .sound(SoundType.METAL).noOcclusion().isRedstoneConductor((s, l, p) -> false)));
 
     static {
         for (ModFluids.FluidEntry f : ModFluids.ALL)
@@ -49,4 +53,5 @@ public final class ModBlocks {
     }
 
     private ModBlocks() {}
+
 }
